@@ -1,3 +1,4 @@
+import branches from "@/data/branches";
 import Link from "next/link";
 import { FaFacebookF, FaPhone, FaEnvelope, FaWhatsapp } from "react-icons/fa";
 import { getAllPosts } from "@/lib/mdx";
@@ -18,10 +19,19 @@ const quickLinks = [
 ];
 
 export default function Footer() {
+  const { lat, lng } = branches[0].coordinates;
+  const mapUrl = "https://www.google.com/maps/search/?api=1&query=" + lat + "," + lng;
   const blogPosts = getAllPosts('blog', { includeNoindex: false }).slice(0, 8);
 
   return (
     <footer className="bg-forest-900 text-gray-400">
+      <div className="map-panel">
+        <div>
+          <strong>Yalova Merkez</strong>
+          <p>Rüstem Paşa, Hürriyet Sk. Büyükgümüş İş Merkezi D:30/7</p>
+        </div>
+        <a className="map-open" href={mapUrl} target="_blank" rel="noopener noreferrer">Google Haritalar’da aç ↗</a>
+      </div>
       {/* Top section: Brand description + CTA */}
       <div className="border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">

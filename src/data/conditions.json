@@ -1,0 +1,140 @@
+[
+  {
+    "label": "Bel ve omurga",
+    "items": [
+      {
+        "id": "siyatik-agrisi",
+        "name": "Siyatik",
+        "href": "/blog/siyatik-agrisi-evde",
+        "question": "Siyatikte ağrı nerelere yayılabilir?",
+        "aliases": "bel bacak kalça sinir"
+      },
+      {
+        "id": "bel-fitigi",
+        "name": "Bel fıtığı",
+        "href": "/calisma-alanlari/bel-fitigi",
+        "question": "Bel fıtığı günlük hareketleri nasıl etkiler?",
+        "aliases": "lomber disk hernisi omurga"
+      },
+      {
+        "id": "skolyoz",
+        "name": "Skolyoz",
+        "href": "/calisma-alanlari/skolyoz-schroth",
+        "question": "Omurga eğriliği nasıl izlenir?",
+        "aliases": "omurga eğriliği"
+      },
+      {
+        "id": "bel-kaymasi",
+        "name": "Bel kayması",
+        "href": "/calisma-alanlari/bel-kaymasi",
+        "question": "Bel kayması nasıl değerlendirilir?",
+        "aliases": "omurga spondilolistezis"
+      },
+      {
+        "id": "cocuklarda-skolyoz",
+        "name": "Çocuklarda skolyoz",
+        "href": "/blog/cocuklarda-skolyoz",
+        "question": "Büyüme döneminde neleri takip edebiliriz?"
+      },
+      {
+        "id": "bel-fitigi-hangi-doktor",
+        "name": "Bel fıtığında ilk başvuru",
+        "href": "/blog/bel-fitigi-hangi-doktor",
+        "question": "Hangi hekime başvurulur?"
+      }
+    ]
+  },
+  {
+    "label": "Boyun, omuz ve el",
+    "items": [
+      {
+        "id": "boyun-tutulmasi",
+        "name": "Boyun ağrısı",
+        "href": "/blog/ofiste-boyun-agrisi",
+        "question": "Masa başında çalışırken neleri değiştirebiliriz?",
+        "aliases": "boyun tutulması"
+      },
+      {
+        "id": "karpal-tunel-sendromu",
+        "name": "Karpal tünel sendromu",
+        "href": "/blog/el-bilegi-agrisi",
+        "question": "Bilek ağrısına uyuşma eşlik ediyorsa nelere bakılır?",
+        "aliases": "el bileği bilek uyuşma"
+      },
+      {
+        "id": "boyun-fitigi-ameliyat-gerekir-mi",
+        "name": "Boyun fıtığı",
+        "href": "/blog/boyun-fitigi-ameliyat-gerekir-mi",
+        "question": "Ameliyat kararı nasıl verilir?",
+        "aliases": "servikal disk hernisi"
+      },
+      {
+        "id": "boyun-duzlesmesi",
+        "name": "Boyun düzleşmesi",
+        "href": "/blog/boyun-duzlesmesi",
+        "question": "Görüntüleme raporundaki ifade neyi anlatır?"
+      },
+      {
+        "id": "omuz-sikisma-sendromu",
+        "name": "Omuz sıkışması",
+        "href": "/blog/omuz-sikisma-sendromu",
+        "question": "Kolu kaldırırken omuz neden ağrıyabilir?"
+      }
+    ]
+  },
+  {
+    "label": "Diz, ayak ve denge",
+    "items": [
+      {
+        "id": "diz-capraz-bag-rehabilitasyon",
+        "name": "Ön çapraz bağ yaralanması",
+        "aliases": "diz acl",
+        "href": "/blog/diz-capraz-bag-rehabilitasyon",
+        "question": "Spora dönüşte hangi beceriler önemlidir?"
+      },
+      {
+        "id": "asil-tendonu-yaralanmasi",
+        "name": "Aşil tendonu yaralanması",
+        "href": "/blog/asil-tendonu-yaralanmasi",
+        "question": "Yürüme ve koşma nasıl etkilenir?",
+        "aliases": "ayak bileği topuk"
+      },
+      {
+        "id": "diz-protezi-rehabilitasyon",
+        "name": "Diz protezi sonrası",
+        "href": "/calisma-alanlari/diz-protezi-rehabilitasyon",
+        "question": "Günlük yaşama dönüş nasıl planlanır?"
+      },
+      {
+        "id": "propriyoseptif-egzersizler",
+        "name": "Denge sorunları",
+        "href": "/blog/propriyoseptif-egzersizler",
+        "question": "Eklemlerimizin konumunu nasıl algılarız?"
+      }
+    ]
+  },
+  {
+    "label": "Kaslar ve spor",
+    "items": [
+      {
+        "id": "fibromiyalji",
+        "name": "Fibromiyalji",
+        "href": "/calisma-alanlari/fibromiyalji",
+        "question": "Fibromiyaljide günlük düzen nasıl planlanır?",
+        "aliases": "yaygın kas ağrısı"
+      },
+      {
+        "id": "tetik-nokta-trigger-point",
+        "name": "Kas ağrısı",
+        "href": "/blog/tetik-nokta-trigger-point",
+        "question": "Tetik nokta ne anlama gelir?"
+      },
+      {
+        "id": "sporcular-icin-yaralanma-onleme",
+        "name": "Spor yaralanmaları",
+        "href": "/blog/sporcular-icin-yaralanma-onleme",
+        "question": "Spor öncesinde yük nasıl planlanır?"
+      }
+    ]
+  }
+]

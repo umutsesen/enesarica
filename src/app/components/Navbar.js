@@ -15,6 +15,7 @@ const topics = [
   { name: 'Reformer Pilates', href: '/calisma-alanlari/reformer-pilates' },
 ];
 const links = [
+  { name: 'Hastalıklar', href: '/hastaliklar' },
   { name: 'Hakkımda', href: '/hakkimda' },
   { name: 'Çalışma Alanları', href: '/calisma-alanlari', disclosure: true },
   { name: 'Rehberler', href: '/blog' },
@@ -104,8 +105,8 @@ export default function Navbar() {
   return (
     <nav ref={navRef} aria-label="Ana menü" onKeyDown={handleNavigationKey} className={`masthead fixed top-0 left-0 right-0 z-50 border-b bg-white border-sand-200${pathname === '/' ? ' masthead-dark' : ''}`}>
       <div className="editorial-shell h-16 flex items-center justify-between gap-4">
-        <Link href="/" aria-label="Fzt. Enes Arıca ana sayfa" className="author-mark"><span aria-hidden="true">EA</span>Fzt. Enes Arıca</Link>
-        <ul className="hidden lg:flex items-center gap-1">
+        <Link href="/" aria-label="Fzt. Enes Arıca ana sayfa" className="author-mark"><span aria-hidden="true">E<i>A</i></span><b>Enes Arıca</b></Link>
+        <ul className="folio-links hidden lg:flex items-center gap-1">
           {links.map((link) => (
             <li key={link.href} ref={link.disclosure ? desktopGroup : null} className="relative" onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setDesktopOpen(false); }}>
               <div className="flex items-center">
@@ -129,8 +130,8 @@ export default function Navbar() {
           ))}
           <li><a href="tel:+905546621245" className="ml-3 inline-block px-4 py-2 rounded text-sm font-medium bg-forest-900 text-white hover:bg-forest-800">+90 554 662 12 45</a></li>
         </ul>
-        <a href="tel:+905546621245" className="lg:hidden ml-auto text-sm font-semibold text-sage-700 py-3">Ara</a>
-        <button ref={mobileTrigger} type="button" aria-label={mobileOpen ? 'Menüyü kapat' : 'Menüyü aç'} aria-expanded={mobileOpen} aria-controls="mobile-navigation" onClick={() => setMobileOpen((open) => !open)} className={'lg:hidden rounded-lg p-2 ' + tone}>
+        <a href="tel:+905546621245" className="folio-call lg:hidden ml-auto text-sm font-semibold text-sage-700 py-3">Ara</a>
+        <button ref={mobileTrigger} type="button" aria-label={mobileOpen ? 'Menüyü kapat' : 'Menüyü aç'} aria-expanded={mobileOpen} aria-controls="mobile-navigation" onClick={() => setMobileOpen((open) => !open)} className={'folio-menu lg:hidden rounded-lg p-2 ' + tone}>
           <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
             <path strokeLinecap="round" d={mobileOpen ? 'm6 6 12 12M6 18 18 6' : 'M4 6h16M4 12h16M4 18h16'} />
           </svg>
