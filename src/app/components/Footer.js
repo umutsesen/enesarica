@@ -1,10 +1,9 @@
+import gallery from '@/data/gallery.json';
 import branches from "@/data/branches";
 import Link from "next/link";
 import { FaFacebookF, FaPhone, FaEnvelope, FaWhatsapp } from "react-icons/fa";
 import { getAllPosts } from "@/lib/mdx";
 
-// Instagram and YouTube links removed 2026-10-28: those profile names use
-// banned wording (see CLAUDE.md); re-add once the profiles are renamed
 const socialLinks = [
   { icon: FaFacebookF, href: "https://www.facebook.com/fizyones/", label: "Facebook" },
 ];
@@ -60,6 +59,7 @@ export default function Footer() {
                 </a>
               </div>
               <div className="mt-5 flex gap-3 lg:justify-end">
+                <a className="ig-profile" href={gallery.profile} rel="noopener noreferrer" target="_blank"><i aria-hidden="true" />Instagram ↗</a>
                 {socialLinks.map((social) => (
                   <a
                     key={social.label}

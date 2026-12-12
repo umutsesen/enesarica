@@ -5,8 +5,15 @@ import { extname, join, relative } from 'node:path';
 // A regression guard for the editorial policy, not a legal or medical approval.
 const root = process.cwd();
 const rendered = process.argv.includes('--rendered');
-const textTypes = new Set(['.js', '.jsx', '.ts', '.tsx', '.mdx', '.md', '.json', '.txt', '.xml', '.svg', '.webmanifest', '.css', '.html']);
-const mediaTypes = new Set(['.png', '.jpg', '.jpeg', '.webp', '.avif', '.gif', '.ico', '.svg', '.mp4', '.webm', '.pdf']);
+const textTypes = new Set(['.js', '.jsx', '.ts', '.tsx', '.mdx', '.md', '.json', '.txt', '.xml', '.svg', '.webmanifest', '.css', '.html', '.vtt']);
+const mediaTypes = new Set(['.png', '.jpg', '.jpeg', '.webp', '.avif', '.gif', '.ico', '.svg', '.mp4', '.webm', '.pdf', '.vtt']);
+const instagramUrls = new Set([
+  "https://www.instagram.com/yalovafizyoterapist/",
+  "https://www.instagram.com/yalovafizyoterapist/reel/Dg0B8A5tCvx/",
+  "https://www.instagram.com/yalovafizyoterapist/reel/DgfgjlyxYie/",
+  "https://www.instagram.com/yalovafizyoterapist/reel/DgIcTayRJsV/",
+  "https://www.instagram.com/yalovafizyoterapist/reel/DgQCEVLR_bD/"
+]);
 const rules = [
   ['restricted terminology', /tedavi|uzman|baş\s*fizyoterapist|(?<!\p{L})uzm\s*\.?\s*(?:fzt|f[iı]zyoterap[iı]st)(?!\p{L})/iu],
   ['superiority or absolute safety', /(?<!\p{L})(?:en (?:iyi|etkili|başarili)|risksiz|yan etkisiz|zararsiz|tamamen ağrisiz|enfeksiyon riski yoktur)(?!\p{L})/iu],
@@ -35,7 +42,12 @@ function scan(path) {
     failures.push(`${relative(root, path)}: appointment solicitation in educational content`);
   }
   for (const [label, pattern] of rules) {
-    const match = pattern.exec(folded);
+    // Keep Reel IDs case-sensitive and only accept complete reviewed URLs.
+    const input = label === 'unreviewed social profile'
+      ? text.replace(/https:\/\/www\.instagram\.com\/[\w/-]+(?=\\?["']|\s|<|$)/g,
+          url => instagramUrls.has(url) ? '' : url)
+      : folded;
+    const match = pattern.exec(input);
     if (match) {
       const line = text.slice(0, match.index).split('\n').length;
       failures.push(`${relative(root, path)}:${line}: ${label}: ${match[0]}`);

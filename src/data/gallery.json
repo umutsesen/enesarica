@@ -1,0 +1,64 @@
+{
+  "handle": "yalovafizyoterapist",
+  "profile": "https://www.instagram.com/yalovafizyoterapist/",
+  "reels": [
+    {
+      "title": "Reformer üzerinde yan destek",
+      "alt": "Reformer üzerinde bir eliyle destek alarak yana uzanan kişi",
+      "poster": "/instagram/Dg0B8A5tCvx.jpg",
+      "url": "https://www.instagram.com/yalovafizyoterapist/reel/Dg0B8A5tCvx/"
+    },
+    {
+      "title": "Reformer ile hareket",
+      "alt": "Pencere önünde reformer üzerinde öne uzanan kişinin silüeti",
+      "poster": "/instagram/DgfgjlyxYie.jpg",
+      "url": "https://www.instagram.com/yalovafizyoterapist/reel/DgfgjlyxYie/"
+    },
+    {
+      "title": "Kalça çevresinde hareket",
+      "alt": "Bir eli yerde, diğer kolu yukarıda olan hareket örneği",
+      "poster": "/instagram/DgIcTayRJsV.jpg",
+      "url": "https://www.instagram.com/yalovafizyoterapist/reel/DgIcTayRJsV/"
+    },
+    {
+      "title": "Ankilozan spondilit",
+      "alt": "Mat ve destek bloklarıyla hareket örneği",
+      "poster": "/instagram/DgQCEVLR_bD.jpg",
+      "url": "https://www.instagram.com/yalovafizyoterapist/reel/DgQCEVLR_bD/"
+    }
+  ],
+  "videos": [
+    {
+      "slug": "skolyoz-ve-durus",
+      "title": "Skolyoz ve duruş",
+      "duration": 62,
+      "description": "Skolyozun neden yalnızca duruş üzerinden değerlendirilemeyeceğini anlatan kısa video."
+    },
+    {
+      "slug": "ankilozan-spondilit",
+      "title": "Ankilozan spondilitte hareket örnekleri",
+      "duration": 36,
+      "description": "Ankilozan spondilit konulu videoda, mat ve destek bloklarıyla yapılan hareket örnekleri gösteriliyor.",
+      "captions": true
+    },
+    {
+      "slug": "hareket-ornekleri",
+      "title": "Fibromiyaljide hareket örnekleri",
+      "duration": 35,
+      "description": "Fibromiyalji hakkında kısa bir anlatımın ardından oturarak ve mat üzerinde yapılan hareketler gösteriliyor.",
+      "captions": true
+    },
+    {
+      "slug": "reformer-pilates",
+      "title": "Reformer üzerinde hareket örneği",
+      "duration": 9,
+      "description": "Reformer ile yapılan bir hareketi gösteren kısa video."
+    },
+    {
+      "slug": "eswt-uygulamasi",
+      "title": "ESWT cihazıyla bir uygulama örneği",
+      "duration": 11,
+      "description": "ESWT cihazının kullanımından kısa bir görüntü."
+    }
+  ]
+}

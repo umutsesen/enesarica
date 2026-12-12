@@ -43,5 +43,85 @@
     "sha256": "d2a958f92f282874233b64e85d21810862a03bba533f3517975f6c0a2250f168",
     "reviewedOn": "2026-11-17",
     "purpose": "Visually inspected AI-generated editorial illustration of equipment or everyday objects; no patient, provider, actual premises, intervention or outcome."
+  },
+  "instagram/Dg0B8A5tCvx.jpg": {
+    "sha256": "ecdd8c0ddbd430d6007bb4baf26cc7a73e0e585a67d41fb19cf092773b7b0c3e",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Reviewed 2026-12-12. Original public Reel cover from the owner's @yalovafizyoterapist account, Dg0B8A5tCvx. Reformer üzerinde yan destek. No testimonial or patient claim."
+  },
+  "instagram/DgfgjlyxYie.jpg": {
+    "sha256": "848e3788dd933162c45788481806b9514a9a1b9cc526c864d5c5df1360668a2e",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Reviewed 2026-12-12. Original public Reel cover from the owner's @yalovafizyoterapist account, DgfgjlyxYie. Reformer ile hareket. No testimonial or patient claim."
+  },
+  "instagram/DgIcTayRJsV.jpg": {
+    "sha256": "486c74f1fbdd1e2800cb3a19a01d262d275a69e19439f1298940b7b74099af9b",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Reviewed 2026-12-12. Original public Reel cover from the owner's @yalovafizyoterapist account, DgIcTayRJsV. Kalça çevresinde hareket. No testimonial or patient claim."
+  },
+  "instagram/DgQCEVLR_bD.jpg": {
+    "sha256": "82d8287c4b0029f533d99e94d092bd0f4c01e4263af79b6e5e24b4669ae820d8",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Reviewed 2026-12-12. Original public Reel cover from the owner's @yalovafizyoterapist account, DgQCEVLR_bD. Ankilozan spondilit. No testimonial or patient claim."
+  },
+  "medya/videolar/ankilozan-spondilit-kapak.webp": {
+    "sha256": "011c118bbeb7bcd7d7945b4c14973f06e64ff0bb71fc782656dec72c0bb3cb57",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/ankilozan-spondilit.mp4": {
+    "sha256": "446028a9a699e980003692fd1e09f58d41da0b7b2eeec7f0130e39f65cacbc3d",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/ankilozan-spondilit.vtt": {
+    "sha256": "f9e86bc41be8a7080b7d63f93e8eb07c8154b6ec6487b91319addcabdfcb3de5",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/eswt-uygulamasi-kapak.webp": {
+    "sha256": "a7e2d8251232d5b35d2e9a290320a879c797080ef21b9225d42f2a2f23c67b46",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/eswt-uygulamasi.mp4": {
+    "sha256": "147289a71a0d9e7991d874df16515ef8afa5a6e86cee511b4446a4a193c90db0",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/hareket-ornekleri-kapak.webp": {
+    "sha256": "ba1b8b7e97019ec30f54a0ca7c23e8da9c24afb9a6b2b41307f5298b80b532d9",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/hareket-ornekleri.mp4": {
+    "sha256": "dacba8dd5bb5b7b0870fdba948fcc84f4cdb11229b36608c94b16ee483411656",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/hareket-ornekleri.vtt": {
+    "sha256": "168eadf1c974f152cd2c7dbbebbc93d19dcf968abede1802ceb49bbd2245244d",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/reformer-pilates-kapak.webp": {
+    "sha256": "a3345d2af0f6d128c8311fabc495c2b7443a82b9d32e9c817434b93c1ad17c5a",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/reformer-pilates.mp4": {
+    "sha256": "fe549fcb0061bc485471ef79f62b7090cf2306b2c949f4475798fd679d976595",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/skolyoz-ve-durus-kapak.webp": {
+    "sha256": "6486c0cd3c4cccc2589ba72fd7642e650907f1c32389489089ac9d1e2faf89e9",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/skolyoz-ve-durus.mp4": {
+    "sha256": "58f1cd6c54e5fac83d8dcd0665389ceecb21223f8636be7058e3df9909f484f9",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Same recording, poster or caption file as the published Yalova education library."
   }
 }

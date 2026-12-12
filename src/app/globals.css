@@ -319,3 +319,68 @@ footer:has(.map-panel) { padding-top:42px; }
 .condition-list>a i { position:absolute; right:6px; top:42%; }
 .lookup,.condition-tools button { border-radius:0; }
 .condition-list>a { scroll-margin-top:85px; }
+
+/* Film and photo gallery */
+.media-gallery { color:#33291e; background:linear-gradient(110deg,#f6efe3,#fffcf6); padding:clamp(36px,5vw,76px) 0; scroll-margin-top:90px }
+.mg-inner { width:min(90%,1250px); margin:auto }
+.mg-heading,.mg-controls,.mg-end,.mg-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap }
+.mg-heading h2 { margin:0; color:inherit; font-size:clamp(1.9rem,3.8vw,3.5rem); line-height:1.13; letter-spacing:-.043em; font-family:Georgia,serif; font-weight:400 }
+.ig-profile,.mg-label { display:inline-flex; align-items:center; gap:8px; font-size:.9rem; font-weight:600 }
+.ig-profile { min-height:38px; color:white; }
+.ig-profile i,.mg-label i { position:relative; flex:none; width:1.17em; height:1.17em; border:1.7px solid; border-radius:32%; display:grid; place-items:center }
+.ig-profile i::before,.mg-label i::before { content:""; border:1.5px solid; border-radius:50%; width:55%; height:55%; box-sizing:border-box }
+.ig-profile i::after,.mg-label i::after { content:""; position:absolute; top:10%; right:10%; height:2px; width:2px; background:currentColor; border-radius:50% }
+.media-gallery .ig-profile,.mg-end a { color:#79432d; text-decoration:none }
+.media-gallery .ig-profile:hover,.mg-end a:hover,.mg-more:hover { text-decoration:underline; text-underline-offset:4px }
+.media-gallery button { cursor:pointer; font:inherit; padding:0; background:none; border:none; color:inherit }
+.mg-controls { margin:18px 0 16px; gap:4px }
+.mg-filters,.mg-arrows { display:flex; gap:6px; align-items:center }
+.mg-filters button,.mg-arrows button,.mg-bar button,.mg-card .mg-expand { border-radius:40px; min-height:40px; border:1px solid color-mix(in srgb,currentColor 22%,transparent); display:grid; place-items:center }
+.mg-filters button { padding:0 16px; font-size:.9rem; font-weight:600 }
+.mg-filters [aria-pressed=true],.mg-controls button:hover { color:white; background:#79432d }
+.mg-arrows button,.mg-bar button,.mg-card .mg-expand { width:40px; font-size:21px; line-height:1 }
+.mg-strip { position:relative; margin:0; padding:0 0 14px; display:grid; grid-auto-flow:column; grid-auto-columns:calc((100% - 64px)/5); gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; scrollbar-color:#79432d55 transparent; list-style:none }
+.mg-card { position:relative; aspect-ratio:3/4; scroll-snap-align:start; overflow:hidden; isolation:isolate; border-radius:6px; background:#33291e; color:white; margin:0 }
+.mg-card img { object-fit:cover; z-index:-1 }
+.mg-card .mg-action { display:flex; flex-direction:column; align-items:flex-start; text-align:left; justify-content:flex-end; padding:16px; gap:9px; width:100%; height:100%; color:white; font-size:.83rem; line-height:1.4; text-decoration:none; background:linear-gradient(0deg,#060d17f2,rgba(6,13,23,.66) 26%,transparent 65%) }
+.mg-action strong { font-size:clamp(1.03rem,1.42vw,1.35rem); line-height:1.18; letter-spacing:-.025em; font-weight:600 }
+.mg-label { position:absolute; left:14px; top:14px; padding:7px 11px; border-radius:24px; font-size:.78rem; background:#0b1528b8; font-variant-numeric:tabular-nums }
+.mg-label b { border:5px solid transparent; border-right:0; border-left:8px solid white }
+.mg-card .mg-expand { position:absolute; top:10px; right:10px; background:#0b1528b8; color:white }
+.mg-card :focus-visible { outline:3px solid white; outline-offset:-5px }
+.mg-end { margin-top:10px; font-size:.88rem }
+.mg-end p { margin:0; line-height:1.6 }
+.mg-end a { font-weight:600 }
+.mg-viewer { position:fixed; inset:0; margin:auto; padding:0; color:white; background:#121820; border-radius:16px; border:none; width:min(94vw,620px); max-height:94dvh; overflow:auto }
+.mg-viewer::backdrop { background:#04101ed6; backdrop-filter:blur(7px) }
+body:has(.mg-viewer[open]) { overflow:hidden }
+.mg-bar { flex-wrap:nowrap; padding:10px 16px }
+.mg-bar button { flex:none; font-size:26px }
+.mg-viewer video,.mg-viewer img { display:block; margin:auto; width:100%; max-height:68dvh; object-fit:contain; height:auto; background:#080d13 }
+.mg-viewer img { max-width:440px }
+.mg-viewer a { display:block; padding:18px; text-align:center; color:inherit }
+@media (min-width:1100px) {
+  .mg-inner:not(:has(.mg-strip li:nth-child(6))) .mg-arrows { display:none }
+}
+@media (max-width:1099px) {
+  .mg-strip { grid-auto-columns:calc((100% - 32px)/3) }
+}
+@media (min-width:721px) {
+  .mg-inner:not(:has(.mg-strip li:nth-child(4))) .mg-arrows { display:none }
+}
+@media (max-width:720px) {
+  .mg-strip { grid-auto-columns:min(62vw,248px); gap:12px }
+  .mg-heading .ig-profile { font-size:.83rem }
+  .mg-controls { margin:12px 0 }
+  .mg-filters,.mg-arrows { gap:3px }
+  .mg-filters button { padding:0 10px; font-size:.79rem }
+  .mg-arrows button { width:36px; min-height:36px }
+}
+@media (max-width:350px) { .mg-filters button { padding:0 6px } }
+@media (prefers-reduced-motion:no-preference) {
+  .mg-strip { scroll-behavior:smooth; animation:gallery-in .35s ease-out }
+  .mg-card img { transition:transform .65s cubic-bezier(.15,.7,.25,1) }
+  .mg-card:hover img,.mg-card:focus-within img { transform:scale(1.05) }
+  .mg-viewer[open] { animation:gallery-in .25s ease-out }
+  @keyframes gallery-in { from { opacity:0; transform:translateY(8px) } }
+}

@@ -12,6 +12,7 @@ export default function GizlilikPolitikasiPage() {
         <h1 className="text-3xl md:text-4xl font-semibold text-forest-900 mb-8 tracking-tight">
           Gizlilik Politikasi
         </h1>
+        <p>Instagram görselleri bu siteden yüklenir. Profil ve Reels bağlantıları yeni sekmede açılır. Instagram’da platformun gizlilik koşulları geçerlidir.</p>
 
         <p>
           Bu gizlilik politikasi, fizyoterapistenesarica.com web sitesini ziyaret ettiginizde

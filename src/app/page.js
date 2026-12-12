@@ -1,3 +1,4 @@
+import MediaGallery from './components/MediaGallery';
 import Explore from './components/Explore';
 import { SITE_URL, SITE_NAME, PERSON_ID } from '@/lib/site'
 import ReadingDesk from './components/ReadingDesk'
@@ -24,6 +25,7 @@ export default function HomePage() {
       }) }} />
       <Hero />
       <ReadingDesk />
+      <MediaGallery />
       <Explore />
       <LatestArticles />
       <AboutPreview />
