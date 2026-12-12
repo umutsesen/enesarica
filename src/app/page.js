@@ -1,4 +1,5 @@
 import { SITE_URL, SITE_NAME, PERSON_ID } from '@/lib/site'
+import ReadingDesk from './components/ReadingDesk'
 import Hero from './components/Hero'
 import VisitInfo from './components/VisitInfo'
 import Specializations from './components/Specializations'
@@ -21,6 +22,7 @@ export default function HomePage() {
         publisher: { '@id': PERSON_ID },
       }) }} />
       <Hero />
+      <ReadingDesk />
       <LatestArticles />
       <AboutPreview />
       <VisitInfo />
