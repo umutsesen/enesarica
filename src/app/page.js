@@ -1,3 +1,4 @@
+import Instagram from './components/Instagram';
 import MediaGallery from './components/MediaGallery';
 import Explore from './components/Explore';
 import { SITE_URL, SITE_NAME, PERSON_ID } from '@/lib/site'
@@ -29,6 +30,7 @@ export default function HomePage() {
       <Explore />
       <LatestArticles />
       <AboutPreview />
+      <Instagram />
       <VisitInfo />
       <Specializations />
       <TreatmentProcess />

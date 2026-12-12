@@ -1,113 +1,125 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useRef, useState, useEffect } from 'react';
+import { flushSync } from 'react-dom';
 import Image from 'next/image';
 import gallery from '@/data/gallery.json';
 
-const { handle, profile, reels } = gallery;
 const videos = gallery.videos.map(film => ({
   ...film,
   poster: '/medya/videolar/' + film.slug + '-kapak.webp',
   file: '/medya/videolar/' + film.slug + '.mp4',
 }));
-const mix = Array.from({ length: Math.max(videos.length, reels.length) },
-  (_, i) => [reels[i], videos[i]]).flat().filter(Boolean);
-const groups = { 'Tümü': mix, 'Videolar': videos, 'Instagram': reels };
+
+const ratios = {
+  'oturarak-omuz-hareketi': 576 / 320,
+  'matta-kalca-hareketleri': 648 / 1000,
+  'ice-basma': 576 / 800,
+  'tenisci-dirsegi-direnc': 576 / 574,
+  'tenisci-dirsegi-esnetme': 576 / 468,
+  'topuk-ayak-tabani': 600 / 540,
+};
 
 function duration(seconds) {
   return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
 }
 
 export default function MediaGallery() {
-  const [filter, setFilter] = useState('Tümü');
-  const [item, setItem] = useState(null);
-  const strip = useRef(null);
-  const viewer = useRef(null);
+  const [index, setIndex] = useState(1);
+  const player = useRef(null);
+  const list = useRef(null);
+  const current = videos[index];
+  const ratio = ratios[current.slug] || 9 / 16;
 
-  function open(entry) {
-    setItem(entry);
-    viewer.current.showModal();
-  }
+  useEffect(() => {
+    const video = player.current;
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let started = false;
+    function sync() {
+      // A playlist tap can scroll the player back before a queued observer event arrives.
+      const bounds = video.getBoundingClientRect();
+      const visibleHeight = Math.min(innerHeight, bounds.bottom) - Math.max(0, bounds.top);
+      const visible = bounds.height > 0 && visibleHeight >= bounds.height * 0.45;
+      if (!visible || document.hidden) {
+        if (!video.paused && !video.matches(':fullscreen')) video.pause();
+      } else if (!started && !motion.matches && !navigator.connection?.saveData) {
+        started = true;
+        video.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
+      }
+    }
 
-  function slide(direction) {
-    const row = strip.current;
-    const max = row.scrollWidth - row.clientWidth;
-    const step = row.children[1].offsetLeft - row.children[0].offsetLeft;
-    const wrap = direction > 0 ? row.scrollLeft >= max - 1 : row.scrollLeft <= 1;
-    row.scrollTo({ left: wrap ? (direction > 0 ? 0 : max) : row.scrollLeft + step * direction });
+    const observer = new IntersectionObserver(sync, { threshold: [0, 0.45, 0.5] });
+    observer.observe(video);
+    document.addEventListener('visibilitychange', sync);
+    return () => {
+      observer.disconnect();
+      document.removeEventListener('visibilitychange', sync);
+    };
+  }, []);
+
+  function select(next) {
+    const position = (next + videos.length) % videos.length;
+    const video = player.current;
+    if (position !== index) {
+      // Start the chosen video in the tap handler, including on mobile Safari.
+      flushSync(() => setIndex(position));
+    } else {
+      video.currentTime = 0;
+    }
+    video.play().catch(() => {});
+    if (video.getBoundingClientRect().top < 70 || video.getBoundingClientRect().bottom > window.innerHeight) {
+      video.scrollIntoView({ block: 'center', behavior: 'instant' });
+    }
+    const row = list.current.children[position];
+    list.current.scrollTop = row.offsetTop - (list.current.clientHeight - row.offsetHeight) / 2;
   }
 
   return (
-    <section className="media-gallery" id="galeri" aria-labelledby="gallery-title">
-      <div className="mg-inner">
-        <div className="mg-heading">
-          <h2 id="gallery-title">Kısa anlatımlar ve hareket</h2>
-          <a className="ig-profile" href={profile} target="_blank" rel="noopener noreferrer">
-            <i aria-hidden="true" />@{handle} ↗
-          </a>
-        </div>
-        <div className="mg-controls">
-          <div className="mg-filters" role="group" aria-label="Galeri filtresi">
-            {Object.keys(groups).map(name => (
-              <button key={name} type="button" aria-pressed={filter === name}
-                onClick={() => setFilter(name)}>{name}</button>
-            ))}
-          </div>
-          <div className="mg-arrows">
-            <button type="button" aria-label="Önceki kare" onClick={() => slide(-1)}>←</button>
-            <button type="button" aria-label="Sonraki kare" onClick={() => slide(1)}>→</button>
+    <section className="cinema" id="galeri" aria-labelledby="cinema-title">
+      <div className="cinema-inner">
+        <div className="cinema-heading">
+          <h2 id="cinema-title">Hareketi izleyin</h2>
+          <div className="cinema-step">
+            <button type="button" onClick={() => select(index - 1)} aria-label="Önceki video">←</button>
+            <span>{index + 1} / {videos.length}</span>
+            <button type="button" onClick={() => select(index + 1)} aria-label="Sonraki video">→</button>
           </div>
         </div>
-        <ul className="mg-strip" key={filter} ref={strip}>
-          {groups[filter].map(entry => (
-            <li className="mg-card" key={entry.poster}>
-              <Image src={entry.poster} alt={entry.alt || ''} fill unoptimized />
-              {entry.url ? (
-                <>
-                  <a className="mg-action" href={entry.url} target="_blank" rel="noopener noreferrer">
-                    <span className="mg-label"><i aria-hidden="true" />Reels</span>
-                    <strong>{entry.title}</strong>
-                    <span>Instagram’da izle ↗</span>
-                  </a>
-                  <button type="button" className="mg-expand" aria-label={entry.title + ' fotoğrafını büyüt'}
-                    onClick={() => open(entry)}>⛶</button>
-                </>
-              ) : (
-                <>
-                  <button type="button" className="mg-action" onClick={() => open(entry)}>
-                    <span className="mg-label"><b aria-hidden="true" />{duration(entry.duration)}</span>
-                    <strong>{entry.title}</strong>
-                    <span>Videoyu izle</span>
+        <div className="cinema-body">
+          <div className="cinema-screen">
+            <video ref={player} style={{ aspectRatio: ratio, '--film-width': ratio }} src={current.file} controls playsInline muted preload="none"
+              poster={current.poster} aria-label={current.title} onPlay={() => {
+                document.querySelectorAll('video').forEach(other => {
+                  if (other !== player.current && !other.paused) other.pause();
+                });
+              }}>
+              {current.captions && <track key={current.slug} kind="captions"
+                src={current.file.replace('.mp4', '.vtt')} srcLang="tr" label="Türkçe" default />}
+            </video>
+          </div>
+          <div className="cinema-info">
+            <div className="cinema-now" aria-live="polite">
+              <h3>{current.title}</h3>
+              <p>{current.description}</p>
+
+            </div>
+            <ol ref={list} className="cinema-list" aria-label="Video listesi">
+              {videos.map((film, i) => (
+                <li key={film.slug}>
+                  <button type="button" onClick={() => select(i)} aria-current={index === i ? 'true' : undefined}>
+                    <Image src={film.poster} alt="" width={76} height={54} unoptimized />
+                    <span>{film.title}</span>
+                    <time dateTime={'PT' + film.duration + 'S'}>{duration(film.duration)}</time>
                   </button>
-                </>
-              )}
-            </li>
-          ))}
-        </ul>
-        <div className="mg-end">
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+        <div className="cinema-note">
           <p>Videolar genel bilgilendirme amaçlıdır. Kişisel programınız için hekiminize ve fizyoterapistinize danışın.</p>
         </div>
       </div>
-      <dialog ref={viewer} className="mg-viewer" aria-label={item?.title}
-        onClose={() => setItem(null)} onClick={event => {
-          if (event.target === viewer.current) viewer.current.close();
-        }}>
-        <div className="mg-bar">
-          <strong>{item?.title}</strong>
-          <button type="button" onClick={() => viewer.current.close()} aria-label="Kapat">×</button>
-        </div>
-        {item && (item.file ? (
-          <video controls playsInline autoPlay src={item.file} poster={item.poster} aria-label={item.title}>
-            {item.captions && <track kind="captions" src={item.file.replace('.mp4', '.vtt')}
-              srcLang="tr" label="Türkçe" default />}
-          </video>
-        ) : (
-          <>
-            <Image src={item.poster} alt={item.alt} width={480} height={640} unoptimized />
-            <a href={item.url} target="_blank" rel="noopener noreferrer">Instagram’da izle ↗</a>
-          </>
-        ))}
-      </dialog>
     </section>
   );
 }

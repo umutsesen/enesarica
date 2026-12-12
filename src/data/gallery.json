@@ -29,6 +29,42 @@
   ],
   "videos": [
     {
+      "slug": "matta-kalca-hareketleri",
+      "title": "Matta kalça hareketleri",
+      "duration": 13,
+      "description": "Top ve matla yapılan iki farklı hareketi yandan izleyin."
+    },
+    {
+      "slug": "oturarak-omuz-hareketi",
+      "title": "Oturarak omuz hareketleri",
+      "duration": 28,
+      "description": "Dirseğin, elin ve omzun birlikte nasıl hareket ettiğini gösteren kısa bir kesit."
+    },
+    {
+      "slug": "ice-basma",
+      "title": "İçe basma ve ayak hareketleri",
+      "duration": 27,
+      "description": "Ayakların blok, basamak ve esnek bantla farklı konumlara gelişini gösteren yakın çekimler."
+    },
+    {
+      "slug": "tenisci-dirsegi-esnetme",
+      "title": "Tenisçi dirseği ve esnetme",
+      "duration": 14,
+      "description": "Dirsek açıkken el bileğinin iki farklı yönde esnetildiği sessiz bir gösterim."
+    },
+    {
+      "slug": "tenisci-dirsegi-direnc",
+      "title": "Tenisçi dirseğinde direnç örnekleri",
+      "duration": 30,
+      "description": "Ağırlık, diğer el ve esnek bantla yapılan el bileği hareketlerini karşılaştırın."
+    },
+    {
+      "slug": "topuk-ayak-tabani",
+      "title": "Topuk ve ayak tabanı",
+      "duration": 22,
+      "description": "Havlu ve küçük bir topla yapılan ayak hareketlerini iki farklı açıdan gösteren kısa video."
+    },
+    {
       "slug": "skolyoz-ve-durus",
       "title": "Skolyoz ve duruş",
       "duration": 62,

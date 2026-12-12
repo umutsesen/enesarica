@@ -123,5 +123,65 @@
     "sha256": "58f1cd6c54e5fac83d8dcd0665389ceecb21223f8636be7058e3df9909f484f9",
     "reviewedOn": "2026-12-12",
     "purpose": "Same recording, poster or caption file as the published Yalova education library."
+  },
+  "medya/videolar/ice-basma-kapak.webp": {
+    "sha256": "f3cb6a44ce8800d1db7f760f648ff4505e2b02fbadf40f773fa379d053865b3c",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/ice-basma.mp4": {
+    "sha256": "47d5babe4ef960a0514e6d0d9b17f6510de3aa5682f515b221a06cc1ceaaced0",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/matta-kalca-hareketleri-kapak.webp": {
+    "sha256": "e3ad74c031f057218fb7787e954c8afebaaa36f2dcfdbc762c905384c2f8c83f",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/matta-kalca-hareketleri.mp4": {
+    "sha256": "8ae6fe68a5a68ae184fb07583b045297d0a13541a0b4a810dc7d1194b4a184f1",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/oturarak-omuz-hareketi-kapak.webp": {
+    "sha256": "27b95ce68039f3ab8d8435c13057e47e0d88dac1195204f34e13118ed476f9ef",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/oturarak-omuz-hareketi.mp4": {
+    "sha256": "c487ce4294f7593f4e1cd4e90256f6f2a018a3b1ec47647b0839d3ddd7237a21",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/tenisci-dirsegi-direnc-kapak.webp": {
+    "sha256": "bda7a00b53487c1ee826c64b2134ec6c4fc73a7662b05a20e74feaee6be6c4fa",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/tenisci-dirsegi-direnc.mp4": {
+    "sha256": "ddb5c1e4b5b854da01c15b7f2544443662a6d9c9e1fd22f4cd356473ed5f17b2",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/tenisci-dirsegi-esnetme-kapak.webp": {
+    "sha256": "7860a2cf9b83b6fbff0036c680b05767a9abb9d0011ae5461ca6878ef58bdda6",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/tenisci-dirsegi-esnetme.mp4": {
+    "sha256": "fe22a628f4161acc220696d4d3b24f64a0fa337a65744f8186dd794b3d8352bf",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/topuk-ayak-tabani-kapak.webp": {
+    "sha256": "c60a1f6634a3e915a3e3027df2a509d92a8c80ac46a9599ceb31d0e2042b2bd4",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "medya/videolar/topuk-ayak-tabani.mp4": {
+    "sha256": "7977b42f4062a8b0447322c72729d1522fe87acb822b2b23c620b8e9be67b0f3",
+    "reviewedOn": "2026-12-12",
+    "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
   }
 }
