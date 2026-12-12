@@ -129,6 +129,7 @@ export default function Navbar() {
           ))}
           <li><a href="tel:+905546621245" className="ml-3 inline-block px-4 py-2 rounded text-sm font-medium bg-forest-900 text-white hover:bg-forest-800">+90 554 662 12 45</a></li>
         </ul>
+        <a href="tel:+905546621245" className="lg:hidden ml-auto text-sm font-semibold text-sage-700 py-3">Ara</a>
         <button ref={mobileTrigger} type="button" aria-label={mobileOpen ? 'Menüyü kapat' : 'Menüyü aç'} aria-expanded={mobileOpen} aria-controls="mobile-navigation" onClick={() => setMobileOpen((open) => !open)} className={'lg:hidden rounded-lg p-2 ' + tone}>
           <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
             <path strokeLinecap="round" d={mobileOpen ? 'm6 6 12 12M6 18 18 6' : 'M4 6h16M4 12h16M4 18h16'} />

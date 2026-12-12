@@ -3,7 +3,7 @@ import Link from 'next/link';
 const preparation = [
   { title: 'Hekim yönlendirmesi', text: 'Hastalık durumlarında uygulamalar, hekim tarafından konulan tanı ve yönlendirme doğrultusunda planlanır.' },
   { title: 'Mevcut belgeler', text: 'Varsa hekim raporunuzu ve mevcut görüntüleme sonuçlarınızı ilk görüşmeye getirebilirsiniz.' },
-  { title: 'Bireysel değerlendirme', text: 'Hareket, kuvvet ve fonksiyon değerlendirilir. Programın içeriği ve izlem aralıkları kişiye göre belirlenir.' },
+  { href: '/blog/fizyoterapi-kac-seans-surer', title: 'Bireysel değerlendirme', text: 'Hareket, kuvvet ve fonksiyon değerlendirilir. Programın içeriği ve izlem aralıkları kişiye göre belirlenir.' },
 ];
 
 export default function AboutPreview() {
@@ -22,6 +22,7 @@ export default function AboutPreview() {
               <li key={item.title} className="border-t border-sage-300 pt-5">
                 <h3 className="mt-3 font-semibold text-forest-900">{item.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-gray-600">{item.text}</p>
+                {item.href && <Link className="inline-block mt-3 text-sm text-sage-700 underline underline-offset-4" href={item.href}>Fizyoterapi kaç seans sürer?</Link>}
               </li>
             ))}
           </ol>

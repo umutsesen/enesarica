@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
     return { title: "Yazı Bulunamadı | Fzt. Enes Arıca" };
   }
   return createPageMetadata({
-    title: post.title + ' | Fzt. Enes Arıca Blog',
+    title: post.title.length <= 42 ? `${post.title} | Fzt. Enes Arıca` : post.title,
     description: post.description,
     path: '/blog/' + slug,
     type: 'article',
@@ -105,17 +105,22 @@ export default async function BlogPostPage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      <div className="bg-forest-900 py-24 md:py-32">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <header className="reading-header">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <nav aria-label="Sayfa yolu" className="flex flex-wrap gap-3 mb-8 text-sm">
+            <Link href="/" className="underline underline-offset-4">Enes Arıca</Link>
+            <span aria-hidden="true">/</span>
+            <Link href="/blog" className="underline underline-offset-4">Rehberler</Link>
+          </nav>
           {post.category && (
-            <span className="text-sage-500 text-sm font-medium tracking-widest uppercase">
+            <span className="text-sage-700 text-sm font-semibold">
               {post.category}
             </span>
           )}
-          <h1 className="text-4xl md:text-5xl font-semibold text-white tracking-tight mt-4">
+          <h1 className="text-4xl md:text-5xl font-semibold text-forest-900 tracking-tight mt-3">
             {post.title}
           </h1>
-          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mt-6 text-sm text-gray-300">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mt-6 text-sm text-gray-600">
             <span>Yayın: <time dateTime={post.date}>{formatDate(post.date)}</time></span>
             {post.updatedDate && post.updatedDate !== post.date && (
               <span>Güncelleme: <time dateTime={post.updatedDate}>{formatDate(post.updatedDate)}</time></span>
@@ -125,28 +130,27 @@ export default async function BlogPostPage({ params }) {
             {post.author && (
               <>
                 <span>&middot;</span>
-                <Link href="/hakkimda" className="underline underline-offset-4 hover:text-white">{post.author}</Link>
+                <Link href="/hakkimda" className="underline underline-offset-4 hover:text-sage-700">{post.author}</Link>
               </>
             )}
           </div>
         </div>
-      </div>
+      </header>
 
-      <div className="py-24 md:py-32">
+      <div className="py-8 md:py-12">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Tıbbi bilgilendirme uyarısı */}
-          <aside className="mb-10 rounded-xl border border-gray-200 bg-sand-50 px-5 py-4">
+          <aside className="mb-8 border-l-2 border-sage-300 pl-5">
             <p className="text-sm text-gray-600 leading-relaxed">
               <strong className="font-semibold text-forest-900">Bilgilendirme:</strong>{' '}
-              Bu yazı yalnızca genel bilgilendirme amacıyla hazırlanmıştır; hekim
-              değerlendirmesinin yerine geçmez. Şikâyetleriniz için hekiminize başvurunuz. Fizyoterapi
-              uygulamaları hekim yönlendirmesi doğrultusunda planlanır ve sonuçlar kişiden kişiye
-              değişir.
+              Bu yazı genel bilgi verir ve hekim değerlendirmesinin yerini tutmaz.
+              Şikâyetleriniz için hekiminize başvurun. Fizyoterapi hekim yönlendirmesiyle
+              planlanır. Sonuçlar kişiye göre değişir.
             </p>
           </aside>
 
           <article
-            className="prose prose-lg max-w-none text-gray-600"
+            className="prose prose-lg reading-copy max-w-none text-gray-600"
             dangerouslySetInnerHTML={{ __html: html }}
           />
 

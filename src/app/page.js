@@ -1,3 +1,4 @@
+import { SITE_URL, SITE_NAME, PERSON_ID } from '@/lib/site'
 import Hero from './components/Hero'
 import VisitInfo from './components/VisitInfo'
 import Specializations from './components/Specializations'
@@ -9,10 +10,20 @@ import HomeContact from './components/HomeContact'
 export default function HomePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        '@id': SITE_URL + '/#website',
+        url: SITE_URL,
+        name: SITE_NAME,
+        alternateName: 'Enes Arıca',
+        inLanguage: 'tr-TR',
+        publisher: { '@id': PERSON_ID },
+      }) }} />
       <Hero />
+      <LatestArticles />
       <AboutPreview />
       <VisitInfo />
-      <LatestArticles />
       <Specializations />
       <TreatmentProcess />
       <HomeContact />
