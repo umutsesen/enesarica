@@ -204,7 +204,7 @@ body {
   .hero-actions .editorial-button { width: 100%; justify-content: space-between; }
 }
 @keyframes portrait-arrival { from { transform: scale(1.055); } }
-@keyframes typeset { from { opacity: .25; transform: translateY(14px); } }
+@keyframes typeset { from { transform: translateY(14px); } }
 @media (prefers-reduced-motion: no-preference) {
   .portrait-frame img { animation: portrait-arrival 2s cubic-bezier(.2,.6,.2,1); }
   .hero-copy,.hero-intro,.hero-actions,.hero-details,.desk-story a { animation: typeset .74s ease-out backwards; }
@@ -301,7 +301,7 @@ footer:has(.map-panel) { padding-top:42px; }
   .condition-shell { overflow-wrap:anywhere; }
 }
 @media(prefers-reduced-motion:no-preference){
-  @keyframes index-in { from { opacity:.35; transform:translateY(12px); } }
+  @keyframes index-in { from { transform:translateY(12px); } }
   .condition-group { animation:index-in .4s ease-out; }
   @supports(animation-timeline:view()){
     .discover-topics nav a { animation:index-in linear backwards; animation-timeline:view(); animation-range:entry 0% entry 90%; }

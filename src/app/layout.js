@@ -5,13 +5,15 @@ import './globals.css';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import { FloatingButtons } from './components/FloatingButtons';
+import SiteAnalytics from './components/SiteAnalytics';
 import { StructuredData } from './components/StructuredData';
 
 
 export const metadata = {
+  referrer: 'no-referrer',
   metadataBase: new URL(SITE_URL),
   ...createPageMetadata({
-    title: 'Fizyoterapist Enes Arıca | Yalova Merkez',
+    title: 'Fizyoterapist Enes Arıca | Hakkımda ve Yazılarım',
     description: 'Enes Arıca’nın fizyoterapiye yaklaşımı, denge ve klinik Pilates yazıları, ilk görüşmede sorabileceğiniz sorular ve Yalova Merkez için iletişim bilgileri.',
   }),
   icons: {
@@ -48,7 +50,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="tr">
       <head>
-        <meta name="designed-by" content="DenkLabs — Made in Deutschland" />
         <meta name="msvalidate.01" content="81AA098D4DAEA88D728AB2657C015DCE" />
       </head>
       <body>
@@ -60,6 +61,7 @@ export default function RootLayout({ children }) {
         <main id="icerik" tabIndex={-1} className="focus:outline-none">{children}</main>
         <Footer />
         <FloatingButtons />
+        <SiteAnalytics />
       </body>
     </html>
   );

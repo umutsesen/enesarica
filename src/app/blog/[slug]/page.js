@@ -219,7 +219,7 @@ export default async function BlogPostPage({ params }) {
                         {r.description}
                       </p>
                     )}
-                    <time className="text-xs text-gray-400 mt-3 block">
+                    <time className="text-sm text-gray-600 mt-3 block">
                       {formatDate(r.date)}
                     </time>
                   </Link>

@@ -67,13 +67,26 @@ for (const path of pages) {
   }
   const expected = new URL(route, siteUrl).href.replace(/\/$/u, '');
   const links = new Set();
+  const whatsappPlacements = [];
   for (const match of html.matchAll(/<a\b[^>]*>/gu)) {
-    const href = attributes(match[0]).href;
+    const anchor = attributes(match[0]);
+    const href = anchor.href;
     if (!href) continue;
     try {
       const destination = new URL(href, expected);
+      if (destination.hostname === 'wa.me') {
+        if (anchor['data-track'] !== 'whatsapp_click' || !anchor['data-placement']) {
+          issues.push(`${label}: WhatsApp link missing click tracking or placement`);
+        }
+        whatsappPlacements.push(anchor['data-placement']);
+      }
       if (destination.origin === origin) links.add(`${origin}${destination.pathname}`.replace(/\/$/u, ''));
     } catch { /* Non-URL anchors cannot establish a crawl path. */ }
+  }
+  for (const placement of route === '/sss' ? ['floating', 'footer', 'faq'] : ['floating', 'footer']) {
+    if (whatsappPlacements.filter(value => value === placement).length !== 1) {
+      issues.push(`${label}: expected one WhatsApp link with placement ${placement}`);
+    }
   }
   internalLinks.set(expected, links);
   const titleTags = [...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gu)];

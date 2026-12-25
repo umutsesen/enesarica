@@ -12,7 +12,6 @@ export default function GizlilikPolitikasiPage() {
         <h1 className="text-3xl md:text-4xl font-semibold text-forest-900 mb-8 tracking-tight">
           Gizlilik Politikasi
         </h1>
-        <p>Instagram görselleri bu siteden yüklenir. Profil ve Reels bağlantıları yeni sekmede açılır. Instagram’da platformun gizlilik koşulları geçerlidir.</p>
 
         <p>
           Bu gizlilik politikasi, fizyoterapistenesarica.com web sitesini ziyaret ettiginizde
@@ -51,13 +50,19 @@ export default function GizlilikPolitikasiPage() {
         </p>
         <ul>
           <li>
-            <strong>Vercel:</strong> Web sitesi barindirma hizmeti
+            <strong>Vercel:</strong> Web sitesi barındırma hizmeti ve çerez kullanmayan
+            ziyaret istatistikleri (Vercel Web Analytics).
           </li>
           <li>
             <strong>Yazı tipleri:</strong> Sitenin alan adından sunulur; sayfa görüntülenirken
             Google Fonts’a ayrıca istek gönderilmez.
           </li>
         </ul>
+        <p>
+          İzin verirseniz Vercel Web Analytics çerez kullanmadan toplu ziyaret ve tıklama sayıları sunar. Harita, telefon, e-posta ve WhatsApp bağlantılarının kullanımı sayılır. Bu sayılar bir mesajın gönderildiğini veya randevu alındığını göstermez.</p>
+          <p>İstatistikler başlangıçta kapalıdır. Kabul veya ret tercihiniz bu sekmenin oturum belleğinde saklanır. Sayfanın altındaki “İstatistik tercihini değiştir” düğmesinden tercihinizi değiştirebilirsiniz. Reddetmeniz siteyi kullanmanızı etkilemez.</p>
+          <p>İstatistiklerde tam sayfa adresi yerine “ana sayfa” veya “rehber” gibi genel bir kategori kullanılır. Bağlantının sayfadaki konumu, yönlendiren sitenin alan adı, ülke, cihaz ve tarayıcı türü ölçülebilir. Konu başlığı, arama parametreleri, telefon numarası ve mesaj metni tıklama verilerine eklenmez. Barındırma ve istatistik hizmetleri kapsamında teknik veriler yurt dışında işlenebilir.
+        </p>
         <p>
           Hizmet sağlayıcılar teknik altyapılarında veri işleyebilir. Veri işleme ve aktarım koşullarıyla ilgili
           ayrıntılar için veri sorumlusuna ulaşabilirsiniz. İletişim kanallarına ilişkin bilgi KVKK aydınlatma metninde yer alır.
@@ -96,7 +101,7 @@ export default function GizlilikPolitikasiPage() {
         </p>
 
         <p className="text-sm text-gray-400 mt-12">
-          Son güncelleme: 3 Kasım 2026
+          Son güncelleme: 19 Aralık 2026
         </p>
       </div>
     </section>

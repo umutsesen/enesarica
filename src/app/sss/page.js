@@ -1,5 +1,6 @@
 import { createPageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
+import WhatsAppLink from '../components/WhatsAppLink';
 
 export const metadata = createPageMetadata({
   title: 'Sık Sorulan Sorular | Fzt. Enes Arıca',
@@ -135,27 +136,24 @@ export default function SSSPage() {
 
             <div className="mt-24 rounded-2xl border border-gray-200 p-8 md:p-12 text-center">
               <h2 className="text-2xl font-semibold text-forest-900 mb-3">
-                Sorunuzun cevabını bulamadınız mı?
+                İçerik hakkında
               </h2>
               <p className="text-gray-500 mb-8">
-                Size yardımcı olmaktan memnuniyet duyarım. Benimle iletişime
-                geçebilirsiniz.
+                Bu bilgiler kişisel değerlendirme yerine geçmez. İlk mesajınızda rapor, fotoğraf veya sağlık bilgisi paylaşmayın.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <Link
                   href="/iletisim"
                   className="px-8 py-4 bg-sage-600 text-white rounded-lg font-medium hover:bg-sage-700 transition-colors"
                 >
-                  İletişime Geç
+                  İletişim bilgileri
                 </Link>
-                <a
-                  href="https://wa.me/905546621245?text=Merhaba%2C%20fizyoterapistenesarica.com%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Bilgi%20almak%20istiyorum."
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <WhatsAppLink
+                  placement="faq"
                   className="px-8 py-4 border border-gray-200 text-forest-900 rounded-lg font-medium hover:bg-gray-50 transition-colors"
                 >
-                  WhatsApp ile Yaz
-                </a>
+                  WhatsApp
+                </WhatsAppLink>
               </div>
             </div>
           </div>

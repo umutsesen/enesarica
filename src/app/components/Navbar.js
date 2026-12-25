@@ -105,7 +105,7 @@ export default function Navbar() {
   return (
     <nav ref={navRef} aria-label="Ana menü" onKeyDown={handleNavigationKey} className={`masthead fixed top-0 left-0 right-0 z-50 border-b bg-white border-sand-200${pathname === '/' ? ' masthead-dark' : ''}`}>
       <div className="editorial-shell h-16 flex items-center justify-between gap-4">
-        <Link href="/" aria-label="Fzt. Enes Arıca ana sayfa" className="author-mark"><span aria-hidden="true">E<i>A</i></span><b>Enes Arıca</b></Link>
+        <Link href="/" aria-label="EA Enes Arıca ana sayfa" className="author-mark"><span aria-hidden="true">E<i>A</i></span> <b>Enes Arıca</b></Link>
         <ul className="folio-links hidden lg:flex items-center gap-1">
           {links.map((link) => (
             <li key={link.href} ref={link.disclosure ? desktopGroup : null} className="relative" onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setDesktopOpen(false); }}>

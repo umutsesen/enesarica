@@ -70,10 +70,13 @@ export default function KVKKPage() {
         <ul>
           <li>Yasal zorunluluk halinde yetkili kamu kurum ve kuruluslari</li>
           <li>
-            Web sitesi altyapisi icin kullanilan hosting hizmet saglayicilari
-            (Vercel)
+            Web sitesi barındırma ve toplu ziyaret istatistikleri için Vercel
           </li>
         </ul>
+        <p>
+          İzin verirseniz Vercel Web Analytics çerez kullanmadan toplu ziyaret ve tıklama sayıları sunar. Harita, telefon, e-posta ve WhatsApp bağlantılarının kullanımı sayılır. Bu sayılar bir mesajın gönderildiğini veya randevu alındığını göstermez.</p>
+          <p>İstatistiklerde tam sayfa adresi yerine “ana sayfa” veya “rehber” gibi genel bir kategori kullanılır. Bağlantının sayfadaki konumu, yönlendiren sitenin alan adı, ülke, cihaz ve tarayıcı türü ölçülebilir. Konu başlığı, arama parametreleri, telefon numarası ve mesaj metni tıklama verilerine eklenmez. Barındırma ve istatistik hizmetleri kapsamında teknik veriler yurt dışında işlenebilir.
+        </p>
         <p>
           Web sitesinde şu anda iletişim formu bulunmamaktadır. Önceki form gönderimleri Web3Forms aracılığıyla iletilmiştir.
           Daha önce gönderilmiş form bilgilerine ilişkin sorularınızı veri sorumlusuna yöneltebilirsiniz.
@@ -148,7 +151,7 @@ export default function KVKKPage() {
         </p>
 
         <p className="text-sm text-gray-400 mt-12">
-          Son güncelleme: 3 Kasım 2026
+          Son güncelleme: 19 Aralık 2026
         </p>
       </div>
     </section>

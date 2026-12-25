@@ -39,10 +39,12 @@ export default function CerezPolitikasiPage() {
         <p>
           Web sitemiz barındırma için Vercel altyapısını kullanır. Yazı tipleri site alan adından
           sunulur; sayfa görüntülenirken Google Fonts’a ayrıca istek gönderilmez.
+          İzin verirseniz Vercel Web Analytics çerez kullanmadan toplu ziyaret ve tıklama sayıları sunar. Harita, telefon, e-posta ve WhatsApp bağlantılarının kullanımı sayılır. Bu sayılar bir mesajın gönderildiğini veya randevu alındığını göstermez. İstatistiklerde tam sayfa adresi yerine “ana sayfa” veya “rehber” gibi genel bir kategori kullanılır. Bağlantının sayfadaki konumu, yönlendiren sitenin alan adı, ülke, cihaz ve tarayıcı türü ölçülebilir. Konu başlığı, arama parametreleri, telefon numarası ve mesaj metni tıklama verilerine eklenmez.
           Sitemizde Google Analytics,
           Microsoft Clarity gibi reklam veya davranışsal izleme amaçlı analitik
           araçlar kullanılmamaktadır.
         </p>
+          <p>İstatistikler başlangıçta kapalıdır. Kabul veya ret tercihiniz bu sekmenin oturum belleğinde saklanır. Sayfanın altındaki “İstatistik tercihini değiştir” düğmesinden tercihinizi değiştirebilirsiniz. Reddetmeniz siteyi kullanmanızı etkilemez.</p>
 
         <h2>3. Çerezleri Yönetme</h2>
         <p>
@@ -64,7 +66,7 @@ export default function CerezPolitikasiPage() {
         </p>
 
         <p className="text-sm text-gray-400 mt-12">
-          Son güncelleme: 3 Kasım 2026
+          Son güncelleme: 19 Aralık 2026
         </p>
       </div>
     </section>

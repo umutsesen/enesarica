@@ -273,16 +273,16 @@ export default function HakkimdaPage() {
       >
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-forest-900 mb-4">
-            Fizyoterapi Sürecini Birlikte Planlayalım
+            İletişim ve ulaşım bilgileri
           </h2>
           <p className="text-gray-500 mb-10">
-            Durumunuza özel bir değerlendirme yapmak için iletişime geçin.
+            Yalova Merkez’deki adres ve çalışma saatleri iletişim sayfasında yer alır.
           </p>
           <Link
             href="/iletisim"
             className="inline-flex items-center px-8 py-4 bg-sage-600 text-white rounded-lg font-medium hover:bg-sage-700 transition-all hover:-translate-y-0.5"
           >
-            Randevu Al
+            İletişim bilgileri
           </Link>
         </div>
       </motion.section>

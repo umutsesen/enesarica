@@ -1,4 +1,4 @@
-import gallery from '@/data/gallery.json';
+import WhatsAppLink from './WhatsAppLink';
 import branches from "@/data/branches";
 import Link from "next/link";
 import { getAllPosts } from "@/lib/mdx";
@@ -33,7 +33,7 @@ export default function Footer() {
           <p>Fizyoterapist · Yalova Merkez</p>
           <a href="tel:+905546621245">+90 554 662 12 45</a>
           <a href="mailto:fizyones77@gmail.com">fizyones77@gmail.com</a>
-          <a href="https://wa.me/905546621245?text=Merhaba%2C%20fizyoterapistenesarica.com%20%C3%BCzerinden%20yaz%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          <WhatsAppLink placement="footer">WhatsApp ↗</WhatsAppLink>
         </div>
         <nav aria-label="Alt menü">
           <h2>Sayfalar</h2>
@@ -47,9 +47,7 @@ export default function Footer() {
         <nav aria-label="Medya ve bağlantılar">
           <h2>Medya</h2>
           <Link href="/#galeri">Videolar</Link>
-          <a className="ig-profile" href={gallery.profile} rel="noopener noreferrer" target="_blank">Instagram ↗</a>
-          <a href="https://www.facebook.com/fizyones/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
-          <a href="https://www.yalovafizyoterapist.com" target="_blank" rel="noopener noreferrer">Yalova Fizyoterapi ↗</a>
+          <a href="https://www.yalovafizyoterapist.com" target="_blank" rel="noopener noreferrer">Yalova Merkez bilgileri ↗</a>
         </nav>
       </div>
 
@@ -58,8 +56,6 @@ export default function Footer() {
         <div className="footer-bottom">
           <p>
             &copy; {new Date().getFullYear()} Fzt. Enes Arıca. Tüm hakları saklıdır.
-            <span className="mx-2 opacity-30">|</span>
-            <a href="https://denklabs.com" target="_blank" rel="noopener noreferrer" className="hover:text-sage-400 transition-colors">Made by DenkLabs</a>
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
             <Link href="/kvkk" className="hover:text-sage-400 transition-colors">KVKK Aydınlatma</Link>
@@ -74,7 +70,7 @@ export default function Footer() {
             Bu web sitesindeki bilgiler genel bilgilendirme amaçlıdır ve hekim değerlendirmesinin yerine geçmez. Tanı ve tıbbi kararlar için mutlaka hekiminize danışınız.
           </p>
           <p>
-            İçerik sorumlusu / Veri sorumlusu: Fzt. Enes Arıca &middot; fizyones77@gmail.com &middot; +90 554 662 12 45 &middot; Son güncelleme: 12 Aralık 2026
+            İçerik sorumlusu / Veri sorumlusu: Fzt. Enes Arıca &middot; fizyones77@gmail.com &middot; +90 554 662 12 45 &middot; Son güncelleme: 19 Aralık 2026
           </p>
           <p>
             Her cerrahi veya girişimsel işlemde sonuçlar kişiden kişiye değişiklik gösterebilir.

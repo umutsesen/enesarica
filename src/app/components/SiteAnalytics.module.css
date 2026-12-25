@@ -1,0 +1,30 @@
+.panel, .settings {
+  background: #fff;
+  color: #16343f;
+  font: 400 14px/1.5 system-ui, sans-serif;
+  text-align: left;
+}
+.panel {
+  position: fixed;
+  z-index: 60;
+  left: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: min(390px, calc(100vw - 106px));
+  max-height: 48dvh;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid #aebfc2;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px #102f4924;
+}
+.panel p { margin: 0; color: inherit; font: inherit; }
+.panel a, .settings button { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.options button, .settings button { cursor: pointer; min-height: 44px; font: inherit; color: inherit; }
+.options button { flex: 1 1 76px; background: white; border: 1px solid currentColor; border-radius: 7px; font-weight: 600; }
+.options button:hover { background: #eaf3f3; }
+.settings { text-align: center; padding: 8px 60px 24px; }
+@media (max-width: 520px) {
+  .panel { left: 8px; width: calc(100vw - 84px); padding: 12px; font-size: 13px; }
+}
+@media print { .panel, .settings { display: none; } }

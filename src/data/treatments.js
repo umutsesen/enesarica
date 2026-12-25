@@ -107,12 +107,12 @@ const treatments = [
     slug: 'evde-fizyoterapi',
     title: 'Evde Fizyoterapi',
     description:
-      'Hareket kısıtlılığı olan hastalar için evde fizyoterapi hizmeti. Ameliyat sonrası ve yaşlı hastalar için özel rehabilitasyon programları.',
+      'Ev programı ile evde sağlık hizmetinin farkı ve taburculuk öncesi sorular.',
     shortDescription:
-      'Hareket kısıtlılığı olan hastalar için evde fizyoterapi hizmeti. Ameliyat sonrası ve yaşlı hastalar için özel rehabilitasyon programları.',
+      'Ev programı ile evde sağlık hizmetinin farkı ve taburculuk öncesi sorular.',
     metaTitle: 'Evde Fizyoterapi | Fizyoterapist Enes Arıca',
     metaDescription:
-      'Evde fizyoterapi hizmeti ile ameliyat sonrası, nörolojik ve ortopedik rehabilitasyon. Fizyoterapist eşliğinde ev ortamında uygulama.',
+      'Ev programı, taburculuk hazırlığı ve evde sağlık hizmeti hakkında genel bilgiler.',
     keywords: ['evde fizyoterapi', 'evde rehabilitasyon', 'mobil fizyoterapi'],
     relatedTreatments: ['ameliyat-sonrasi-rehabilitasyon', 'norolojik-rehabilitasyon', 'manuel-terapi'],
   },

@@ -20,14 +20,13 @@ export function StructuredData() {
       {
         '@type': 'LocalBusiness',
         '@id': BUSINESS_ID,
-        name: 'Yalova Fizyoterapi',
+        name: 'Fizyoterapist Enes Arıca',
         url: CLINIC_URL,
         telephone: location.phone,
         email: 'fizyones77@gmail.com',
         logo: new URL('logo.webp', CLINIC_URL).href,
         image: new URL('imgs/og-yalova-fizyoterapi-v2.jpg', CLINIC_URL).href,
         areaServed: { '@type': 'City', name: 'Yalova' },
-        sameAs: ['https://www.facebook.com/fizyones'],
         address: {
           '@type': 'PostalAddress',
           streetAddress: 'Rüstem Paşa, Hürriyet Sk. Büyükgümüş İş Merkezi D:30/7',
