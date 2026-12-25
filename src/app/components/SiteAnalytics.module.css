@@ -1,30 +1,36 @@
-.panel, .settings {
-  background: #fff;
-  color: #16343f;
-  font: 400 14px/1.5 system-ui, sans-serif;
-  text-align: left;
+/* Compact consent bar leaves the contact shortcut clear. */
+.panel,.settings {
+  background:white;
+  color:var(--press);
+  font:400 14px/1.45 var(--reading);
 }
 .panel {
-  position: fixed;
-  z-index: 60;
-  left: 16px;
-  bottom: max(16px, env(safe-area-inset-bottom));
-  width: min(390px, calc(100vw - 106px));
-  max-height: 48dvh;
-  overflow: auto;
-  padding: 16px;
-  border: 1px solid #aebfc2;
-  border-radius: 14px;
-  box-shadow: 0 4px 24px #102f4924;
+  position:fixed;
+  z-index:31;
+  bottom:max(12px,env(safe-area-inset-bottom));
+  left:max(14px,calc((100vw - 970px) / 2));
+  width:min(970px,100vw - 112px);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  max-height:40dvh;
+  overflow:auto;
+  padding:12px 18px;
+  border:1px solid var(--hair);
+  border-radius:5px;
+  box-shadow:0 3px 20px #0001;
 }
-.panel p { margin: 0; color: inherit; font: inherit; }
-.panel a, .settings button { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.options button, .settings button { cursor: pointer; min-height: 44px; font: inherit; color: inherit; }
-.options button { flex: 1 1 76px; background: white; border: 1px solid currentColor; border-radius: 7px; font-weight: 600; }
-.options button:hover { background: #eaf3f3; }
-.settings { text-align: center; padding: 8px 60px 24px; }
-@media (max-width: 520px) {
-  .panel { left: 8px; width: calc(100vw - 84px); padding: 12px; font-size: 13px; }
+.panel p {margin:0;color:inherit;font:inherit}
+.panel a,.settings button {color:inherit;text-decoration:underline;text-underline-offset:3px}
+.options {display:flex;gap:8px;flex-shrink:0}
+.options button,.settings button {cursor:pointer;min-height:44px;font:inherit;color:inherit}
+.options button {flex:1 0 auto;padding:0 18px;background:white;border:1px solid currentColor;border-radius:4px;font-weight:600}
+.options button:hover {background:var(--mist)}
+.settings {text-align:center;padding:8px 60px 24px}
+@media (max-width:760px) {
+  .panel {left:0;bottom:0;width:100%;display:block;padding:10px 82px max(10px,env(safe-area-inset-bottom)) 14px;font-size:13px;border-width:1px 0 0}
+  .options {margin-top:7px}
+  .options button {padding:0 8px}
 }
-@media print { .panel, .settings { display: none; } }
+@media print {.panel,.settings {display:none}}

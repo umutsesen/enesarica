@@ -1,3 +1,5 @@
+import Checklist from './components/Checklist';
+import Notebook from './components/Notebook';
 import MediaGallery from './components/MediaGallery';
 import Explore from './components/Explore';
 import { SITE_URL, SITE_NAME, PERSON_ID } from '@/lib/site'
@@ -25,12 +27,14 @@ export default function HomePage() {
       }) }} />
       <Hero />
       <ReadingDesk />
-      <MediaGallery />
+      <Notebook />
       <Explore />
       <LatestArticles />
       <AboutPreview />
+      <MediaGallery />
       <VisitInfo />
       <Specializations />
+      <Checklist />
       <TreatmentProcess />
       <HomeContact />
     </>

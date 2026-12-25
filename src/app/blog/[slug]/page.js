@@ -28,6 +28,7 @@ export async function generateMetadata({ params }) {
     description: post.description,
     path: '/blog/' + slug,
     type: 'article',
+    editorial: post.editorial,
     publishedTime: post.date,
     modifiedTime: post.updatedDate || post.date,
   });
@@ -65,7 +66,7 @@ export default async function BlogPostPage({ params }) {
     "@type": "Article",
     "headline": post.title,
     "description": post.description,
-    "author": {
+    "author": post.editorial ? undefined : {
       "@type": "Person",
       "@id": PERSON_ID,
       "name": "Fzt. Enes Arıca",
@@ -127,6 +128,7 @@ export default async function BlogPostPage({ params }) {
             )}
             <span>&middot;</span>
             <span>{post.readingTime} dk okuma</span>
+            {post.editorial && <span>Bilgi notu</span>}
             {post.author && (
               <>
                 <span>&middot;</span>
@@ -168,9 +170,9 @@ export default async function BlogPostPage({ params }) {
           )}
 
           <div className="mt-12 rounded-2xl p-8 bg-forest-900 text-center">
-            <h3 className="text-xl font-semibold text-white mb-2">
+            <h2 className="text-xl font-semibold text-white mb-2">
               İçerik hakkında
-            </h3>
+            </h2>
             <p className="text-gray-300 text-sm mb-6">
               Bu yazı kişisel değerlendirme veya uygulama önerisi yerine geçmez. İçerikle ilgili sorularınız için editörün iletişim bilgileri aşağıdadır.
             </p>
@@ -182,14 +184,14 @@ export default async function BlogPostPage({ params }) {
             </Link>
           </div>
 
-          <div className="mt-8 rounded-2xl p-8 border border-gray-100">
+          {!post.editorial && <div className="mt-8 rounded-2xl p-8 border border-gray-100">
             <h3 className="font-semibold text-forest-900">Fzt. Enes Arıca</h3>
             <p className="text-gray-600 text-sm mt-2">
               Omurga sağlığı, ağrı yönetimi ve hareket kalitesi üzerine çalışan
               fizyoterapist. Yazılarımda klinik karar verme sürecimi ve danışanlarıma
               anlattığım pratik çerçeveyi paylaşıyorum.
             </p>
-          </div>
+          </div>}
 
           {related.length > 0 && (
             <div className="mt-16">

@@ -22,7 +22,7 @@ export default function BlogPage() {
             Fizyoterapi Yazıları ve Rehberleri
           </h1>
           <p className="mt-5 max-w-2xl text-gray-600 leading-relaxed">
-            Görüşmeye hazırlık ve hareket sağlığı üzerine Fzt. Enes Arıca’nın bilgilendirme yazıları.
+            Fzt. Enes Arıca’nın yazıları ve görüşmeye hazırlık için bilgi notları.
           </p>
           <Link href="/blog/yalova-fizyoterapi-rehberi" className="mt-5 inline-block font-medium text-sage-700 underline underline-offset-4">
             İlk fizyoterapi görüşmesine hazırlık rehberi

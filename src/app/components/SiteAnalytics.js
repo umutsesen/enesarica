@@ -44,7 +44,7 @@ export default function SiteAnalytics() {
       )}
       {open ? (
         <aside className={styles.panel} aria-label="İsteğe bağlı istatistikler">
-          <p>Sayfa türlerini ve tıklamaları Vercel ile toplu olarak ölçmemize izin verir misiniz? Teknik veriler yurt dışında işlenebilir. <a href="/gizlilik-politikasi">Gizlilik bilgileri</a></p>
+          <p>Vercel ile sayfa türlerini ve tıklamaları ölçebilir miyiz? Teknik veriler yurt dışında işlenebilir. <a href="/gizlilik-politikasi">Gizlilik bilgileri</a></p>
           <div className={styles.options}>
             <button type="button" onClick={() => choose('no')}>Reddet</button>
             <button type="button" onClick={() => choose('yes')}>Kabul et</button>

@@ -2,6 +2,7 @@ import './type/fonts.css';
 import { createPageMetadata } from '@/lib/metadata';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
+import './edition.css';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import { FloatingButtons } from './components/FloatingButtons';

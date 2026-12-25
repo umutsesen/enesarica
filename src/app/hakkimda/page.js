@@ -1,10 +1,6 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "framer-motion";
 
-const ease = [0.25, 0.4, 0.25, 1];
 
 const discussionSteps = [
   { label: '01', title: 'İhtiyaçlarınızı anlatın', desc: 'Günlük yaşamda zorlandığınız hareketleri, sorularınızı ve önceliklerinizi ilk görüşmede paylaşabilirsiniz.' },
@@ -39,22 +35,16 @@ export default function HakkimdaPage() {
       {/* Hero */}
       <div className="bg-sand-50 py-24 md:py-32 border-b border-gray-100 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <motion.p
-            initial={{ opacity: 0, x: -20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, ease }}
+          <p
             className="text-sage-600 text-xs font-semibold tracking-[0.2em] uppercase mb-4"
           >
             Fizyoterapist
-          </motion.p>
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.1, ease }}
+          </p>
+          <h1
             className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-forest-900"
           >
             Hakkımda
-          </motion.h1>
+          </h1>
         </div>
       </div>
 
@@ -62,11 +52,7 @@ export default function HakkimdaPage() {
       <section className="py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-5 gap-16 items-start">
-            <motion.div
-              initial={{ clipPath: "inset(100% 0 0 0)" }}
-              whileInView={{ clipPath: "inset(0% 0 0 0)" }}
-              transition={{ duration: 1, ease: [0.76, 0, 0.24, 1] }}
-              viewport={{ once: true, margin: "-100px" }}
+            <div
               className="lg:col-span-2"
             >
               <div className="aspect-[3/4] relative rounded-2xl overflow-hidden">
@@ -78,31 +64,19 @@ export default function HakkimdaPage() {
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
               </div>
-            </motion.div>
+            </div>
             <div className="lg:col-span-3">
-              <motion.p
-                initial={{ opacity: 0, x: -15 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, ease }}
-                viewport={{ once: true }}
+              <p
                 className="text-sage-600 text-sm font-medium tracking-widest uppercase mb-4"
               >
                 Biyografi
-              </motion.p>
-              <motion.h2
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1, ease }}
-                viewport={{ once: true }}
+              </p>
+              <h2
                 className="text-3xl md:text-4xl font-semibold tracking-tight text-forest-900 mb-8"
               >
                 Fzt. Enes Arıca
-              </motion.h2>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2, ease }}
-                viewport={{ once: true }}
+              </h2>
+              <div
                 className="space-y-6 text-gray-600 leading-relaxed"
               >
                 <p>
@@ -114,7 +88,7 @@ export default function HakkimdaPage() {
                 <p>
                   Bir görüşmede hangi hareketlerde zorlandığınızı, neyi yapmak istediğinizi ve size önerilen plan hakkında merak ettiklerinizi paylaşabilirsiniz. Hedeflerin ve izlem zamanının anlaşılır biçimde konuşulması, sürece katılımınız açısından önemlidir.
                 </p>
-              </motion.div>
+              </div>
             </div>
           </div>
         </div>
@@ -125,33 +99,21 @@ export default function HakkimdaPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-5 gap-16">
             <div className="lg:col-span-2 lg:sticky lg:top-32 lg:self-start">
-              <motion.p
-                initial={{ opacity: 0, x: -15 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.5, ease }}
-                viewport={{ once: true }}
+              <p
                 className="text-sage-600 text-xs font-semibold tracking-[0.2em] uppercase mb-4"
               >
                 İlk Görüşme
-              </motion.p>
-              <motion.h2
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.1, ease }}
-                viewport={{ once: true }}
+              </p>
+              <h2
                 className="text-3xl md:text-4xl font-semibold tracking-tight text-forest-900 mb-4"
               >
                 Birlikte konuşacağımız başlıklar
-              </motion.h2>
-              <motion.p
-                initial={{ opacity: 0, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.2, ease }}
-                viewport={{ once: true }}
+              </h2>
+              <p
                 className="text-gray-500 leading-relaxed"
               >
                 Belgeleriniz, günlük yaşam hedefleriniz ve aklınızdaki sorular, görüşmenin başlangıç noktasıdır.
-              </motion.p>
+              </p>
             </div>
 
             <div className="lg:col-span-3">
@@ -159,28 +121,24 @@ export default function HakkimdaPage() {
                 <div className="absolute left-4 md:left-6 top-0 bottom-0 w-px bg-gray-200" />
                 <div className="space-y-10">
                   {discussionSteps.map((item, i) => (
-                    <motion.div
+                    <div
                       key={i}
-                      initial={{ opacity: 0, x: -30 }}
-                      whileInView={{ opacity: 1, x: 0 }}
-                      transition={{ duration: 0.5, delay: i * 0.08, ease }}
-                      viewport={{ once: true, margin: "-50px" }}
+
+
+
+
                       className="relative pl-12 md:pl-16 group"
                     >
-                      <motion.div
-                        initial={{ scale: 0 }}
-                        whileInView={{ scale: 1 }}
-                        transition={{ duration: 0.4, delay: i * 0.08 + 0.1, ease }}
-                        viewport={{ once: true }}
+                      <div
                         className="absolute left-2 md:left-4 top-1 w-5 h-5 rounded-full border-2 border-sage-600 bg-sage-600"
                       >
                         <div className="absolute inset-0 rounded-full bg-sage-600/20 scale-[2]" />
-                      </motion.div>
+                      </div>
 
                       <span className="text-sage-600 text-sm font-semibold">{item.label}</span>
                       <h3 className="text-lg font-semibold text-forest-900 mt-1">{item.title}</h3>
                       <p className="text-gray-600 mt-1">{item.desc}</p>
-                    </motion.div>
+                    </div>
                   ))}
                 </div>
               </div>
@@ -192,32 +150,24 @@ export default function HakkimdaPage() {
       {/* Topic guides */}
       <section className="py-24 md:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.p
-            initial={{ opacity: 0, x: -15 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, ease }}
-            viewport={{ once: true }}
+          <p
             className="text-sage-600 text-sm font-medium tracking-widest uppercase mb-4"
           >
             Bilgi Rehberleri
-          </motion.p>
-          <motion.h2
-            initial={{ opacity: 0, y: 25 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1, ease }}
-            viewport={{ once: true }}
+          </p>
+          <h2
             className="text-3xl md:text-4xl font-semibold tracking-tight text-forest-900 mb-16"
           >
             Sitedeki konu başlıkları
-          </motion.h2>
+          </h2>
           <div className="grid md:grid-cols-3 gap-6">
             {practiceAreas.map((cert, i) => (
-              <motion.div
+              <div
                 key={i}
-                initial={{ opacity: 0, y: 30, scale: 0.97 }}
-                whileInView={{ opacity: 1, y: 0, scale: 1 }}
-                transition={{ duration: 0.5, delay: i * 0.1, ease }}
-                viewport={{ once: true, margin: "-50px" }}
+
+
+
+
                 className="rounded-2xl p-8 border border-gray-100 hover:border-sage-600/30 hover:shadow-md hover:-translate-y-1 transition-all duration-300"
               >
                 <h3 className="text-xl font-semibold text-forest-900">
@@ -229,7 +179,7 @@ export default function HakkimdaPage() {
                 <p className="text-gray-600 mt-4 leading-relaxed">
                   {cert.desc}
                 </p>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
@@ -238,11 +188,7 @@ export default function HakkimdaPage() {
       {/* Philosophy */}
       <section className="py-24 md:py-32 bg-sand-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease }}
-            viewport={{ once: true, margin: "-100px" }}
+          <div
             className="max-w-3xl mx-auto text-center"
           >
             <p className="text-sage-600 text-xs font-semibold tracking-[0.2em] uppercase mb-4">
@@ -259,16 +205,12 @@ export default function HakkimdaPage() {
                 Sorularınızı paylaşmanız, anlamadığınız bir açıklamanın yeniden ele alınması ve planın izlem görüşmelerinde gözden geçirilmesi bu yaklaşımın parçasıdır. Süreç ve yanıt kişiden kişiye değişir.
               </p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
       {/* CTA */}
-      <motion.section
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease }}
-        viewport={{ once: true, margin: "-80px" }}
+      <section
         className="py-20 md:py-28 bg-sand-50"
       >
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -285,7 +227,7 @@ export default function HakkimdaPage() {
             İletişim bilgileri
           </Link>
         </div>
-      </motion.section>
+      </section>
     </div>
   );
 }

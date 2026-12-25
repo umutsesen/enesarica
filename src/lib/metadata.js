@@ -1,6 +1,6 @@
 import { SITE_URL, SITE_NAME, PORTRAIT_URL } from './site';
 
-export function createPageMetadata({ title, description, path = '/', type = 'website', publishedTime, modifiedTime, robots }) {
+export function createPageMetadata({ title, description, path = '/', type = 'website', publishedTime, modifiedTime, editorial, robots }) {
   const url = `${SITE_URL}${path === '/' ? '' : path}`;
   const image = { url: PORTRAIT_URL, width: 2048, height: 1368, alt: SITE_NAME };
   return {
@@ -19,7 +19,7 @@ export function createPageMetadata({ title, description, path = '/', type = 'web
       ...(type === 'article' ? {
         publishedTime,
         modifiedTime,
-        authors: [`${SITE_URL}/hakkimda`],
+        authors: editorial ? undefined : [`${SITE_URL}/hakkimda`],
       } : {}),
     },
     twitter: {
