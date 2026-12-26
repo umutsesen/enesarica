@@ -193,5 +193,155 @@
     "sha256": "43f218c91bd958a98c3fcbdd6ae07c92fb12dba77dd71ffa692e8abf0bb26d00",
     "reviewedOn": "2026-12-26",
     "purpose": "Reduced motion still of the line animation."
+  },
+  "yazi/spora-donus-antrenman-notlari.webp": {
+    "sha256": "534a090827068eea8c6ab403faf0e607b030ebd7598f3af7ae5733b2f7912f58",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Generated editorial still life or landscape. Illustrative only, no patient, personal information or clinical claim."
+  },
+  "yazi/merdiven-inmek-cikmak-denge.webp": {
+    "sha256": "db25b2f8702393ee803142c434ce78e964bf1023d869fe905fa2b63ecbc9ae8f",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Generated editorial still life or landscape. Illustrative only, no patient, personal information or clinical claim."
+  },
+  "yazi/hareket.webp": {
+    "sha256": "4baac60c728c7d8b141a9b3a51eb61a5def60c1da5a21a8f209a2ef1d72ccd29",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Generated editorial still life or landscape. Illustrative only, no patient, personal information or clinical claim."
+  },
+  "yazi/sehir.webp": {
+    "sha256": "e562efe757a1d677611397e8bb746f9129c927fa225693a0d6b186dfcfb4c769",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Generated editorial still life or landscape. Illustrative only, no patient, personal information or clinical claim."
+  },
+  "yazi/40-yas-ustu-omurga-sagligi.webp": {
+    "sha256": "c78177f413b6de59cb3ce0b01e7a5815cdc752b10f2adf1f37242a240ebae907",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for 40-yas-ustu-omurga-sagligi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/ameliyatsiz-yontemler.webp": {
+    "sha256": "a2143785e1d784118eb52958e01f760f1740c89c128be10e14aa88b0dfa51f47",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for ameliyatsiz-yontemler. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/asil-tendonu-yaralanmasi.webp": {
+    "sha256": "9ac3360dbc963654d30cd5fcc6bd7a65165c201a393460f2ef0c05c8b2b0a91f",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for asil-tendonu-yaralanmasi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/bel-agrisina-karsi-evde-yapilabilecek-egzersizler.webp": {
+    "sha256": "92eb00f6372f8b843198c7fcc1a42179f47c668355a4009ddbd3ed064dc2fed1",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for bel-agrisina-karsi-evde-yapilabilecek-egzersizler. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/bel-fitigi-egzersizleri.webp": {
+    "sha256": "89cdae82b6ba368efccef1582f2091956954f8c9dd34ae92863aa101154eaa80",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for bel-fitigi-egzersizleri. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/bel-fitigi-hangi-doktor.webp": {
+    "sha256": "b4b93d188533c0cf1173232a15fc659862d1b82d169dab8024b15b9eae435851",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for bel-fitigi-hangi-doktor. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/boyun-duzlesmesi.webp": {
+    "sha256": "dc479f6e2811bb52fe7cae21c3093291b64fb72678a350a59d6527232c8bb657",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for boyun-duzlesmesi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/boyun-fitigi-ameliyat-gerekir-mi.webp": {
+    "sha256": "75e05b067b4bc52cb8a681fac3011ddf1a2bd84a470e772e0268c311f6a446ef",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for boyun-fitigi-ameliyat-gerekir-mi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/cocuklarda-skolyoz.webp": {
+    "sha256": "e64a2c2516ce5ca3fe4f9253f388ca59efaebec45cd0d6d7c60be032aef7c8c2",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for cocuklarda-skolyoz. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/diz-capraz-bag-rehabilitasyon.webp": {
+    "sha256": "d95c56f188a42b0ef03bfd823b2d78278ab223e4665ce2978ca5f6d7e03d0358",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for diz-capraz-bag-rehabilitasyon. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/el-bilegi-agrisi.webp": {
+    "sha256": "debc45fd3f618da291325c0a3404c26a4a43362847fea5f56e441c56b9ecb6ec",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for el-bilegi-agrisi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/fizyoterapi-kac-seans-surer.webp": {
+    "sha256": "dd7d8273a6f4be1c3cd9c4040083b9aa928269545f6f1021b1856ce2b0ba9c23",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for fizyoterapi-kac-seans-surer. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/fizyoterapi-ne-zaman.webp": {
+    "sha256": "6a262c38ad22f2b8e180d65a6b8683d1633b1c211003b40b5ea90fd323e82d20",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for fizyoterapi-ne-zaman. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/ftr-hekimi-fizyoterapist-farki.webp": {
+    "sha256": "27f290dd956b2524d5abb8128f5be038a7aa557725542d9beebde31bc81724b7",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for ftr-hekimi-fizyoterapist-farki. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/hamilelikte-fizyoterapi.webp": {
+    "sha256": "f377fa048a34deee8252397a181ff15119ce5e5dbff52525a5ed4bb1604b894f",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for hamilelikte-fizyoterapi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/mckenzie-metodu.webp": {
+    "sha256": "a3bd1dfb8b2576fa59722d9db6c96b21214ac54ff277e5f77f183a2e7207fd10",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for mckenzie-metodu. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/ofiste-boyun-agrisi.webp": {
+    "sha256": "e11520c63d2be3fa75946174b1341ed6a0b5ec57a57015e464b1196f985eeba0",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for ofiste-boyun-agrisi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/omuz-sikisma-sendromu.webp": {
+    "sha256": "43a3e4df30b8e767bf8db9e72a469f4a325f2a88cd04f1cb84764aeac4654106",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for omuz-sikisma-sendromu. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/propriyoseptif-egzersizler.webp": {
+    "sha256": "7938b641cb677484fd47cb3f9a7ed9658d067e1eb9828e8db744b56c70e9eaf4",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for propriyoseptif-egzersizler. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/reformer-klinik-pilates-farklari.webp": {
+    "sha256": "e7d628e271e6d0e6288ad4f49a3026e0fe1a81f995a046ad6c4e54ca3e37cb71",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for reformer-klinik-pilates-farklari. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/schroth-metodu.webp": {
+    "sha256": "e4244cd14073e69daaf00a92b69de090bb81cf1aa543389576bd35e06e6ae4f5",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for schroth-metodu. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/siyatik-agrisi-evde.webp": {
+    "sha256": "e0ce5c9aa7a47a9326bd140ea8591856cc6f6c6e9915451d6ea7017d848a2933",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for siyatik-agrisi-evde. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/skolyoz-nedir-belirtileri-nelerdir.webp": {
+    "sha256": "280fb1d6868e188e31054d01d66754a271b59727ccb6215a9a0179b53e043b52",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for skolyoz-nedir-belirtileri-nelerdir. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/sporcular-icin-yaralanma-onleme.webp": {
+    "sha256": "0f87a6f4ac6ac026f5c8a27f9deabebd07c67622640f438f2c2473748f9e86e1",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for sporcular-icin-yaralanma-onleme. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/tetik-nokta-trigger-point.webp": {
+    "sha256": "649c4b70f093d976e006966b9d128273846a190290c74e501116d855634efb62",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for tetik-nokta-trigger-point. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
+  },
+  "yazi/yalova-fizyoterapi-rehberi.webp": {
+    "sha256": "aed826d5a01e49e8f1cc420bf6c3b30268c1e16f3cdaf1748a6215b0e828e062",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Original generated editorial illustration for yalova-fizyoterapi-rehberi. Symbolic artwork, no identifiable patient, promotional text or outcome claim."
   }
 }

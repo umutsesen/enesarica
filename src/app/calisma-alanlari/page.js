@@ -1,3 +1,5 @@
+import Artwork from '@/app/components/Artwork';
+
 import Link from 'next/link';
 import { treatments } from '@/data/treatments';
 
@@ -35,12 +37,13 @@ const categories = [
 export default function CalismaAlanlariPage() {
   return (
     <div className="field-directory">
-      <header>
-        <div className="editorial-shell">
+      <header className="folio-scene">
+        <div>
           <p className="kicker">Fizyoterapist Enes Arıca</p>
           <h1>Çalışma alanlarım</h1>
           <p>Omurgadan spor yaralanmalarına kadar her başlıkta değerlendirme sürecini ve görüşmede sorabileceğiniz soruları bulabilirsiniz.</p>
         </div>
+        <Artwork slug="hareket" priority />
       </header>
       <div className="editorial-shell">
         {categories.map(({label, slugs}) => (

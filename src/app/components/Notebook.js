@@ -1,3 +1,5 @@
+import Artwork from '@/app/components/Artwork';
+
 import Link from 'next/link';
 import notes from '@/data/notes.json';
 
@@ -15,6 +17,7 @@ export default function Notebook({ index = false }) {
           {notes.map(note => (
             <Link key={note.slug} className="paper-entry" href={'/blog/' + note.slug}>
               <i aria-hidden="true">↗</i>
+              <Artwork slug={note.slug} thumbnail />
               <small>{note.category}</small>
               <Title>{note.title}</Title>
               <p>{note.description}</p>

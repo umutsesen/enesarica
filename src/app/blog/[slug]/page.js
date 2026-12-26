@@ -1,3 +1,5 @@
+import Artwork from '@/app/components/Artwork';
+
 import { createPageMetadata } from '@/lib/metadata';
 import { PERSON_ID } from '@/lib/site';
 import { notFound } from "next/navigation";
@@ -66,6 +68,7 @@ export default async function BlogPostPage({ params }) {
     "@type": "Article",
     "headline": post.title,
     "description": post.description,
+    "image": `https://www.fizyoterapistenesarica.com/yazi/${slug}.webp`,
     "author": post.editorial ? undefined : {
       "@type": "Person",
       "@id": PERSON_ID,
@@ -137,6 +140,7 @@ export default async function BlogPostPage({ params }) {
             )}
           </div>
         </div>
+        <Artwork slug={slug} priority />
       </header>
 
       <div className="py-8 md:py-12">
@@ -206,8 +210,9 @@ export default async function BlogPostPage({ params }) {
                   <Link
                     key={r.slug}
                     href={`/blog/${r.slug}`}
-                    className="group rounded-2xl p-6 border border-gray-100 hover:border-sage-600/30 hover:shadow-sm transition-all"
+                    className="more-stories"
                   >
+                    <Artwork slug={r.slug} thumbnail />
                     {r.category && (
                       <span className="text-xs font-medium text-sage-600 uppercase tracking-wider">
                         {r.category}

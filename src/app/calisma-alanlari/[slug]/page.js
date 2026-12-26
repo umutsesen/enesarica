@@ -66,7 +66,7 @@ export default async function TreatmentPage({ params }) {
     <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaGraph) }} />
 
-      <div className="bg-forest-900 py-24 md:py-32">
+      <div className="field-title">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-sage-500 text-sm font-medium tracking-widest uppercase mb-4">
             Çalışma Alanları
@@ -79,12 +79,12 @@ export default async function TreatmentPage({ params }) {
 
       {/* Breadcrumb */}
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-        <ol className="flex items-center text-sm text-gray-500 gap-2">
+        <ol className="flex items-center text-sm text-gray-600 gap-2 flex-wrap">
           <li><Link href="/" className="hover:text-sage-600 transition-colors">Ana Sayfa</Link></li>
           <li>/</li>
           <li><Link href="/calisma-alanlari" className="hover:text-sage-600 transition-colors">Çalışma Alanları</Link></li>
           <li>/</li>
-          <li className="text-forest-900 font-medium truncate">{post.title}</li>
+          <li className="text-forest-900 font-medium">{post.title}</li>
         </ol>
       </nav>
 

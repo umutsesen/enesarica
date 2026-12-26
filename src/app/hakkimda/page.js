@@ -31,7 +31,7 @@ const practiceAreas = [
 
 export default function HakkimdaPage() {
   return (
-    <div className="pt-20">
+    <div className="pt-20 profile">
       {/* Hero */}
       <div className="bg-sand-50 py-24 md:py-32 border-b border-gray-100 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -60,6 +60,7 @@ export default function HakkimdaPage() {
                   src="/imgs/enes-arica.webp"
                   alt="Fzt. Enes Arıca - Fizyoterapist"
                   fill
+                  priority
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />

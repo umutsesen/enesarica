@@ -1,3 +1,6 @@
+import WhatsAppLink from '../components/WhatsAppLink';
+import Artwork from '@/app/components/Artwork';
+
 import branches from '@/data/branches';
 import { OPENING_HOURS } from '@/lib/site';
 import VisitInfo from '@/app/components/VisitInfo';
@@ -7,12 +10,17 @@ export default function IletisimPage() {
   const directionsUrl = 'https://www.google.com/maps/dir/?api=1&destination=' + location.coordinates.lat + ',' + location.coordinates.lng;
   return (
     <div className="pt-20">
-      <header className="bg-sand-50 py-14 md:py-20 border-b border-sand-200">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+      <header className="folio-scene">
+        <div>
           <p className="text-sage-700 text-sm font-medium mb-4">Fzt. Enes Arıca · Yalova Merkez</p>
           <h1 className="text-4xl md:text-5xl font-semibold tracking-tight text-forest-900">İletişim ve randevu bilgileri</h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-gray-600">Adres, çalışma saatleri ve iletişim kanalları. Hastalık durumlarında fizyoterapi uygulamaları hekim tanısı ve yönlendirmesi doğrultusunda planlanır.</p>
+          <div className="folio-links-contact">
+            <a href={'tel:' + location.phone}>+90 554 662 12 45</a>
+            <WhatsAppLink placement="contact">WhatsApp ↗</WhatsAppLink>
+          </div>
         </div>
+        <Artwork slug="sehir" priority />
       </header>
       <section className="py-14 md:py-20">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">

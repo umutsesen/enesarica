@@ -1,8 +1,9 @@
+import { storyImage } from '@/data/storyImage';
 import { SITE_URL, SITE_NAME, PORTRAIT_URL } from './site';
 
 export function createPageMetadata({ title, description, path = '/', type = 'website', publishedTime, modifiedTime, editorial, robots }) {
   const url = `${SITE_URL}${path === '/' ? '' : path}`;
-  const image = { url: PORTRAIT_URL, width: 2048, height: 1368, alt: SITE_NAME };
+  const image = storyImage(SITE_URL, path) || { url: PORTRAIT_URL, width: 2048, height: 1368, alt: SITE_NAME };
   return {
     title,
     description,
