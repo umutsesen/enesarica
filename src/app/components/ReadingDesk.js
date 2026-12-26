@@ -18,7 +18,13 @@ export default function ReadingDesk() {
   return (
     <section className="reading-desk" aria-label="Seçili yazılar">
       <div className="editorial-shell desk-row">
-        <h2>Okuma önerisi</h2>
+        <div className="desk-mark">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcSet="/ritim.png" />
+            <img src="/ritim.gif" width="82" height="82" alt="" />
+          </picture>
+          <h2>Okuma önerisi</h2>
+        </div>
         <div className="desk-story" aria-live="polite" aria-atomic="true">
           <Link href={href} key={href}>
             <span>{category}</span>

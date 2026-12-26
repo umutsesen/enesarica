@@ -183,5 +183,15 @@
     "sha256": "7977b42f4062a8b0447322c72729d1522fe87acb822b2b23c620b8e9be67b0f3",
     "reviewedOn": "2026-12-12",
     "purpose": "Owner-supplied movement demonstration, edited for public viewing. Silent excerpt or matching poster, no treatment claims or patient information."
+  },
+  "ritim.gif": {
+    "sha256": "359a92cc2d530f1c44c6adc331535b8fbe7585c190e52087f94697cbf8b98d30",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Four seconds of original orange line animation on charcoal, inspected across the sequence. No text or people."
+  },
+  "ritim.png": {
+    "sha256": "43f218c91bd958a98c3fcbdd6ae07c92fb12dba77dd71ffa692e8abf0bb26d00",
+    "reviewedOn": "2026-12-26",
+    "purpose": "Reduced motion still of the line animation."
   }
 }
