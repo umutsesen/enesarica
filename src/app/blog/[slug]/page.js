@@ -1,13 +1,16 @@
 import Artwork from '@/app/components/Artwork';
+import TrainingRecord from '../TrainingRecord';
 
 import { createPageMetadata } from '@/lib/metadata';
-import { PERSON_ID } from '@/lib/site';
+import { PERSON_ID, SITE_URL } from '@/lib/site';
+import { storyImage } from '@/data/storyImage';
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getBlogPost, getAllBlogPosts, compileContent } from "@/lib/mdx";
 
 function formatDate(date) {
   return new Date(date).toLocaleDateString("tr-TR", {
+    timeZone: "UTC",
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -68,7 +71,7 @@ export default async function BlogPostPage({ params }) {
     "@type": "Article",
     "headline": post.title,
     "description": post.description,
-    "image": `https://www.fizyoterapistenesarica.com/yazi/${slug}.webp`,
+    "image": storyImage(SITE_URL, '/blog/' + slug)?.url,
     "author": post.editorial ? undefined : {
       "@type": "Person",
       "@id": PERSON_ID,
@@ -159,6 +162,8 @@ export default async function BlogPostPage({ params }) {
             className="prose prose-lg reading-copy max-w-none text-gray-600"
             dangerouslySetInnerHTML={{ __html: html }}
           />
+
+          {post.recordFields && <TrainingRecord fields={post.recordFields} />}
 
           {post.tags && post.tags.length > 0 && (
             <div className="mt-12 pt-8 border-t border-gray-100 flex flex-wrap gap-2">
