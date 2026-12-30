@@ -108,7 +108,7 @@ body {
 .desk-story a:hover { color: #87432b; }
 .desk-story i { font: 19px system-ui; color: #864931; }
 .desk-story span { display: block; font: 600 13px/1.6 system-ui; color: #854936; margin-bottom: 4px; }
-.desk-switch { margin-right: clamp(0px, 680px - 50vw, 66px); display: flex; align-items: center; gap: 15px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.desk-switch { margin-right: clamp(0px, 576px + 6.5rem - 50vw, 4.25rem); display: flex; align-items: center; gap: 15px; font-size: 13px; font-variant-numeric: tabular-nums; }
 .desk-switch button { font-size: 23px; width: 44px; height: 44px; border: 1px solid #ad8b70; border-radius: 50%; transition: background .3s,color .3s; }
 .desk-switch button:hover { color: white; background: #59321f; }
 .reading-header { padding: 112px 0 46px; background: linear-gradient(125deg,#faf7f1,#f3e5d3); border-bottom: 1px solid #e5dfd9; }
