@@ -14,10 +14,10 @@ function formatDate(date) {
 
 export default function BlogPage() {
   const posts = getAllPosts('blog', { includeNoindex: false });
-  const [featured, ...rest] = posts;
+  const [featured] = posts;
   const sports = [];
   const archive = [];
-  for (const post of rest) {
+  for (const post of posts) {
     const section = ['Spor', 'Denge'].includes(post.category) ? sports : archive;
     section.push(post);
   }

@@ -13,6 +13,7 @@ const issues = [];
 const titles = new Map();
 const canonicals = new Set();
 const indexable = new Set();
+const archivePaths = [];
 const internalLinks = new Map();
 const origin = new URL(siteUrl).origin;
 const allowedTypes = new Set([
@@ -89,6 +90,18 @@ for (const path of pages) {
     }
   }
   internalLinks.set(expected, links);
+  if (route === '/blog') {
+    // Count only topic cards. A featured banner is not a substitute for a card.
+    const archive = html.replace(/<!--.*?-->/gu, '');
+    const groups = [...archive.matchAll(/<div class="issue-grid">([\s\S]*?)<\/div>/gu)];
+    const jumps = [...archive.matchAll(/<a href="#(?:spor|arsiv)">[^<]*\((\d+)\)<\/a>/gu)];
+    if (groups.length !== 2 || jumps.length !== groups.length) issues.push('Archive section links missing');
+    for (const [i, group] of groups.entries()) {
+      const paths = [...group[1].matchAll(/<a\b[^>]*>/gu)].map(match => attributes(match[0]).href);
+      if (Number(jumps[i]?.[1]) !== paths.length) issues.push('Archive topic count differs from cards');
+      archivePaths.push(...paths);
+    }
+  }
   const titleTags = [...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gu)];
   const title = decode(titleTags[0]?.[1]).trim();
   if (titleTags.length !== 1 || !title) issues.push(`${label}: expected one nonempty title`);
@@ -137,6 +150,11 @@ for (const path of pages) {
   if (!types.has('LocalBusiness')) issues.push(`${label}: business JSON-LD must be server-rendered`);
   if (route === '/sss' && (!types.has('FAQPage') || !types.has('BreadcrumbList'))) issues.push(`${label}: FAQ and breadcrumb JSON-LD must be server-rendered`);
   if (route === '/' && siteUrl.includes('fizyoterapistenesarica') && !types.has('Person')) issues.push(`${label}: person JSON-LD must be server-rendered`);
+}
+
+const expectedArticles = [...indexable].map(url => new URL(url).pathname).filter(path => path.startsWith('/blog/'));
+if (JSON.stringify(archivePaths.sort()) !== JSON.stringify(expectedArticles.sort())) {
+  issues.push('The archive must list every indexable article exactly once');
 }
 
 // A sitemap entry alone does not make a page discoverable through site navigation.

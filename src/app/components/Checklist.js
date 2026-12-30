@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import usePrintSection from './usePrintSection';
 
 const items = [
   "Antrenmana katılma ve maça çıkma kararları nasıl ayrılıyor?",
@@ -10,13 +11,7 @@ const items = [
 ];
 
 export default function Checklist() {
-  function printList() {
-    const root = document.documentElement;
-    root.dataset.printList = "true";
-    const reset = () => { delete root.dataset.printList; };
-    window.addEventListener("afterprint", reset, { once: true });
-    window.print();
-  }
+  const printList = usePrintSection('printList');
 
   return (
     <section className="worksheet" aria-labelledby="sheet-title">

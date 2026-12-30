@@ -142,6 +142,11 @@ export default async function BlogPostPage({ params }) {
               </>
             )}
           </div>
+          {post.recordFields && (
+            <a className="mt-4 inline-flex min-h-11 items-center underline underline-offset-4" href="#antrenman-formu">
+              Yazdırılabilir antrenman formuna geç ↓
+            </a>
+          )}
         </div>
         <Artwork slug={slug} priority />
       </header>
