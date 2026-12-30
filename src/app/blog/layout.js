@@ -1,7 +1,7 @@
 import { createPageMetadata } from '@/lib/metadata';
 export const metadata = createPageMetadata({
-  title: 'Fizyoterapi Rehberleri | Fzt. Enes Arıca',
-  description: 'Fzt. Enes Arıca’nın fizyoterapi görüşmesine hazırlık, seans süreci ve hareket sağlığı üzerine bilgilendirme yazıları.',
+  title: 'Spor, denge ve fizyoterapi yazıları | Fzt. Enes Arıca',
+  description: 'Antrenman günlüğü örnekleri, spora dönüşte sorulacak sorular, merdivende denge ve ilk fizyoterapi görüşmesine hazırlık üzerine yazılar.',
   path: '/blog',
 });
 

@@ -13,6 +13,11 @@ const issues = [];
 const titles = new Map();
 const canonicals = new Set();
 const indexable = new Set();
+const archivePaths = [];
+let siteUpdated;
+const footerDateFormat = new Intl.DateTimeFormat('tr-TR', {
+  timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric',
+});
 const internalLinks = new Map();
 const origin = new URL(siteUrl).origin;
 const allowedTypes = new Set([
@@ -62,6 +67,15 @@ for (const path of pages) {
   const label = relative(output, path);
   const route = label === 'index.html' ? '/' : `/${label.slice(0, -5)}`;
   const html = readFileSync(path, 'utf8');
+  if (route === '/') {
+    const footer = html.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/u)?.[1];
+    const time = footer?.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})"[^>]*>([^<]+)<\/time>/iu);
+    siteUpdated = time?.[1];
+    if (!siteUpdated || !Number.isFinite(Date.parse(siteUpdated)) ||
+        time[2] !== footerDateFormat.format(new Date(siteUpdated))) {
+      issues.push('Missing or inconsistent site update date in the footer');
+    }
+  }
   if (['index.html', 'iletisim.html'].includes(label) && /<form\b/i.test(html)) {
     issues.push(`${label}: website contact form is suspended`);
   }
@@ -89,6 +103,26 @@ for (const path of pages) {
     }
   }
   internalLinks.set(expected, links);
+  if (route === '/blog') {
+    // Count only topic cards. A featured banner is not a substitute for a card.
+    const archive = html.replace(/<!--.*?-->/gu, '');
+    const nav = archive.match(/<nav\b[^>]*class="issue-jumps"[^>]*>([\s\S]*?)<\/nav>/u)?.[1] || '';
+    const jumps = [...nav.matchAll(/<a\b([^>]*)>([^<]*)<\/a>/gu)];
+    const groups = [...archive.matchAll(/<div class="issue-guide">\s*<h2\b([^>]*)>[\s\S]*?<\/div>\s*<div class="issue-grid">([\s\S]*?)<\/div>/gu)];
+    if (groups.length !== 2 || jumps.length !== 2) issues.push('Archive section links missing');
+    for (const id of ['spor', 'arsiv']) {
+      const links = jumps.filter(match => attributes(match[1]).href === '#' + id);
+      const sections = groups.filter(match => attributes(match[1]).id === id);
+      if (links.length !== 1 || sections.length !== 1) {
+        issues.push('Expected one archive link and heading for #' + id);
+        continue;
+      }
+      const paths = [...sections[0][2].matchAll(/<a\b[^>]*>/gu)].map(match => attributes(match[0]).href);
+      const count = links[0][2].match(/\((\d+)\)$/u)?.[1];
+      if (Number(count) !== paths.length) issues.push('Archive topic count differs from cards for #' + id);
+      archivePaths.push(...paths);
+    }
+  }
   const titleTags = [...html.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gu)];
   const title = decode(titleTags[0]?.[1]).trim();
   if (titleTags.length !== 1 || !title) issues.push(`${label}: expected one nonempty title`);
@@ -139,6 +173,11 @@ for (const path of pages) {
   if (route === '/' && siteUrl.includes('fizyoterapistenesarica') && !types.has('Person')) issues.push(`${label}: person JSON-LD must be server-rendered`);
 }
 
+const expectedArticles = [...indexable].map(url => new URL(url).pathname).filter(path => path.startsWith('/blog/'));
+if (JSON.stringify(archivePaths.sort()) !== JSON.stringify(expectedArticles.sort())) {
+  issues.push('The archive must list every indexable article exactly once');
+}
+
 // A sitemap entry alone does not make a page discoverable through site navigation.
 // Traverse rendered anchors so circular orphan groups also fail this guard.
 const reachable = new Set();
@@ -186,6 +225,9 @@ for (const name of sitemapFiles) {
     if (source) {
       const { data } = matter(readFileSync(source, 'utf8'));
       const actual = data.updatedDate || data.date;
+      if (route.startsWith('/blog/') && actual && new Date(actual) > new Date(siteUpdated)) {
+        issues.push(route + ': site footer predates article update');
+      }
       if (actual && (!modified || new Date(modified).toISOString() !== new Date(actual).toISOString())) issues.push(`${route}: sitemap lastmod must match its content date`);
     } else if (modified) issues.push(`${route}: omit lastmod when no recorded content date exists`);
   }

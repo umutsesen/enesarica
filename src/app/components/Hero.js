@@ -14,8 +14,8 @@ export default function Hero() {
           <b>Enes</b>{' '}<em>Arıca</em>
         </h1>
         <div className="intro-note">
-          <p>Bir basamağı inerken dengeyi nasıl koruruz? Sahaya dönüşü nasıl planlarız? Hareket üzerine yazdıklarımı burada bulabilirsiniz.</p>
-          <Link href="/blog">Yazıları oku <span aria-hidden="true">↗</span></Link>
+          <p>Merdiven inerken tırabzana ne zaman uzanıyorsunuz? Sahaya döndüğünüzde hangi çalışmalara katıldınız? Yazılarda bu soruları günlük örneklerle ele alıyorum.</p>
+          <Link href="/blog">Yazılara göz atın <span aria-hidden="true">↗</span></Link>
         </div>
         <div className="author-address">
           <p>Yalova Merkez</p>

@@ -1,13 +1,15 @@
 import Image from 'next/image';
 import artwork from '@/data/artwork.json';
+import { artworkSlug } from '@/data/storyImage';
 
 // Thumbnails sit inside named links. Only the full-size image needs alternative text.
 export default function Artwork({ slug, thumbnail = false, priority = false }) {
-  const item = artwork[slug];
+  const imageSlug = artworkSlug(slug);
+  const item = artwork[imageSlug];
   if (!item) return null;
   const image = (
     <Image
-      src={`/yazi/${slug}.webp`}
+      src={`/yazi/${imageSlug}.webp`}
       width={item.width}
       height={item.height}
       alt={thumbnail ? '' : item.alt}

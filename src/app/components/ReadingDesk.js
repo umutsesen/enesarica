@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 
 const readings = [
+  ['Kuvvet', 'Ağırlık antrenmanı günlüğü nasıl tutulur?', '/blog/agirlik-antrenmani-kayit'],
   ['İlk görüşme', 'Fizyoterapi kaç seans sürer?', '/blog/fizyoterapi-kac-seans-surer'],
   ['Günlük yaşam', 'Ofiste boyun ağrısı ve hareket molaları', '/blog/ofiste-boyun-agrisi'],
   ['Denge', 'Propriyosepsiyon nedir?', '/blog/propriyoseptif-egzersizler'],
