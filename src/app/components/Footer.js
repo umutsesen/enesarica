@@ -70,7 +70,7 @@ export default function Footer() {
             Bu web sitesindeki bilgiler genel bilgilendirme amaçlıdır ve hekim değerlendirmesinin yerine geçmez. Tanı ve tıbbi kararlar için mutlaka hekiminize danışınız.
           </p>
           <p>
-            İçerik sorumlusu / Veri sorumlusu: Fzt. Enes Arıca &middot; fizyones77@gmail.com &middot; +90 554 662 12 45 &middot; Son güncelleme: <time dateTime="2026-12-29">29 Aralık 2026</time>
+            İçerik sorumlusu / Veri sorumlusu: Fzt. Enes Arıca &middot; fizyones77@gmail.com &middot; +90 554 662 12 45 &middot; Son güncelleme: <time dateTime="2026-12-30">30 Aralık 2026</time>
           </p>
           <p>
             Her cerrahi veya girişimsel işlemde sonuçlar kişiden kişiye değişiklik gösterebilir.
